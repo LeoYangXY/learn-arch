@@ -1,0 +1,1120 @@
+{
+  "devices": null,
+  "error_delta": {
+    "0": {
+      "crc": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "recovery": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "replay": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "1": {
+      "crc": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "recovery": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "replay": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "2": {
+      "crc": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "recovery": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "replay": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "3": {
+      "crc": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "recovery": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "replay": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "4": {
+      "crc": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "recovery": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "replay": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "5": {
+      "crc": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "recovery": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "replay": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "6": {
+      "crc": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "recovery": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "replay": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "7": {
+      "crc": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "recovery": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "replay": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "idle_kib": {
+    "0": {
+      "rx": [
+        0
+      ],
+      "tx": [
+        0
+      ],
+      "wire_rx": [
+        2
+      ],
+      "wire_tx": [
+        5
+      ]
+    },
+    "1": {
+      "rx": [
+        0
+      ],
+      "tx": [
+        0
+      ],
+      "wire_rx": [
+        3
+      ],
+      "wire_tx": [
+        3
+      ]
+    },
+    "2": {
+      "rx": [
+        0
+      ],
+      "tx": [
+        0
+      ],
+      "wire_rx": [
+        3
+      ],
+      "wire_tx": [
+        4
+      ]
+    },
+    "3": {
+      "rx": [
+        0
+      ],
+      "tx": [
+        0
+      ],
+      "wire_rx": [
+        1
+      ],
+      "wire_tx": [
+        4
+      ]
+    },
+    "4": {
+      "rx": [
+        0
+      ],
+      "tx": [
+        0
+      ],
+      "wire_rx": [
+        6
+      ],
+      "wire_tx": [
+        7
+      ]
+    },
+    "5": {
+      "rx": [
+        0
+      ],
+      "tx": [
+        0
+      ],
+      "wire_rx": [
+        2
+      ],
+      "wire_tx": [
+        3
+      ]
+    },
+    "6": {
+      "rx": [
+        0
+      ],
+      "tx": [
+        0
+      ],
+      "wire_rx": [
+        3
+      ],
+      "wire_tx": [
+        5
+      ]
+    },
+    "7": {
+      "rx": [
+        0
+      ],
+      "tx": [
+        0
+      ],
+      "wire_rx": [
+        4
+      ],
+      "wire_tx": [
+        5
+      ]
+    }
+  },
+  "nvml_py": "13.615.71",
+  "samples": [
+    {
+      "cards": [
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 120811,
+          "sm_mhz": 1980,
+          "temp_c": 35
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 118154,
+          "sm_mhz": 1980,
+          "temp_c": 35
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 120797,
+          "sm_mhz": 1980,
+          "temp_c": 32
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 117236,
+          "sm_mhz": 1980,
+          "temp_c": 31
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 116568,
+          "sm_mhz": 1980,
+          "temp_c": 34
+        },
+        {
+          "busy_pct": 1,
+          "mem_mhz": 2619,
+          "power_mw": 120298,
+          "sm_mhz": 1980,
+          "temp_c": 36
+        },
+        {
+          "busy_pct": 1,
+          "mem_mhz": 2619,
+          "power_mw": 119680,
+          "sm_mhz": 1980,
+          "temp_c": 31
+        },
+        {
+          "busy_pct": 1,
+          "mem_mhz": 2619,
+          "power_mw": 117314,
+          "sm_mhz": 1980,
+          "temp_c": 31
+        }
+      ],
+      "case": "start",
+      "wall_s": 0.0
+    },
+    {
+      "cards": [
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 108239,
+          "sm_mhz": 1980,
+          "temp_c": 36
+        },
+        {
+          "busy_pct": 2,
+          "mem_mhz": 2619,
+          "power_mw": 100958,
+          "sm_mhz": 1980,
+          "temp_c": 35
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 75518,
+          "sm_mhz": 345,
+          "temp_c": 31
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 71993,
+          "sm_mhz": 345,
+          "temp_c": 30
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 71917,
+          "sm_mhz": 345,
+          "temp_c": 33
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 74302,
+          "sm_mhz": 345,
+          "temp_c": 35
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 73098,
+          "sm_mhz": 345,
+          "temp_c": 30
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 72618,
+          "sm_mhz": 345,
+          "temp_c": 30
+        }
+      ],
+      "case": "path:0>2",
+      "wall_s": 3.732
+    },
+    {
+      "cards": [
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 135094,
+          "sm_mhz": 1980,
+          "temp_c": 36
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 117464,
+          "sm_mhz": 1980,
+          "temp_c": 35
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 118368,
+          "sm_mhz": 1980,
+          "temp_c": 32
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 114997,
+          "sm_mhz": 1980,
+          "temp_c": 31
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 114170,
+          "sm_mhz": 1980,
+          "temp_c": 34
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 123422,
+          "sm_mhz": 1980,
+          "temp_c": 36
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 113518,
+          "sm_mhz": 1980,
+          "temp_c": 31
+        },
+        {
+          "busy_pct": 2,
+          "mem_mhz": 2619,
+          "power_mw": 92759,
+          "sm_mhz": 1980,
+          "temp_c": 31
+        }
+      ],
+      "case": "path:1>2",
+      "wall_s": 5.774
+    },
+    {
+      "cards": [
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 122897,
+          "sm_mhz": 1980,
+          "temp_c": 36
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 125707,
+          "sm_mhz": 1980,
+          "temp_c": 35
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 133201,
+          "sm_mhz": 1980,
+          "temp_c": 33
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 118921,
+          "sm_mhz": 1980,
+          "temp_c": 31
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 116351,
+          "sm_mhz": 1980,
+          "temp_c": 34
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 118063,
+          "sm_mhz": 1980,
+          "temp_c": 36
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 117785,
+          "sm_mhz": 1980,
+          "temp_c": 32
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 118931,
+          "sm_mhz": 1980,
+          "temp_c": 31
+        }
+      ],
+      "case": "path:2>5",
+      "wall_s": 7.782
+    },
+    {
+      "cards": [
+        {
+          "busy_pct": 2,
+          "mem_mhz": 2619,
+          "power_mw": 122274,
+          "sm_mhz": 1980,
+          "temp_c": 36
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 115910,
+          "sm_mhz": 1980,
+          "temp_c": 35
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 121660,
+          "sm_mhz": 1980,
+          "temp_c": 32
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 131553,
+          "sm_mhz": 1980,
+          "temp_c": 31
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 119593,
+          "sm_mhz": 1980,
+          "temp_c": 34
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 122568,
+          "sm_mhz": 1980,
+          "temp_c": 36
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 122067,
+          "sm_mhz": 1980,
+          "temp_c": 32
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 118895,
+          "sm_mhz": 1980,
+          "temp_c": 31
+        }
+      ],
+      "case": "path:4>1",
+      "wall_s": 9.892
+    },
+    {
+      "cards": [
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 124507,
+          "sm_mhz": 1980,
+          "temp_c": 36
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 118666,
+          "sm_mhz": 1980,
+          "temp_c": 35
+        },
+        {
+          "busy_pct": 2,
+          "mem_mhz": 2619,
+          "power_mw": 122843,
+          "sm_mhz": 1980,
+          "temp_c": 33
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 115172,
+          "sm_mhz": 1980,
+          "temp_c": 31
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 116705,
+          "sm_mhz": 1980,
+          "temp_c": 34
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 131439,
+          "sm_mhz": 1980,
+          "temp_c": 37
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 117632,
+          "sm_mhz": 1980,
+          "temp_c": 32
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 118560,
+          "sm_mhz": 1980,
+          "temp_c": 31
+        }
+      ],
+      "case": "path:5>3",
+      "wall_s": 12.0
+    },
+    {
+      "cards": [
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 120356,
+          "sm_mhz": 1980,
+          "temp_c": 36
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 121305,
+          "sm_mhz": 1980,
+          "temp_c": 35
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 122143,
+          "sm_mhz": 1980,
+          "temp_c": 32
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 119592,
+          "sm_mhz": 1980,
+          "temp_c": 32
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 117262,
+          "sm_mhz": 1980,
+          "temp_c": 35
+        },
+        {
+          "busy_pct": 2,
+          "mem_mhz": 2619,
+          "power_mw": 122016,
+          "sm_mhz": 1980,
+          "temp_c": 37
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 138146,
+          "sm_mhz": 1980,
+          "temp_c": 33
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 115211,
+          "sm_mhz": 1980,
+          "temp_c": 32
+        }
+      ],
+      "case": "path:6>7",
+      "wall_s": 14.021
+    },
+    {
+      "cards": [
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 118689,
+          "sm_mhz": 1980,
+          "temp_c": 36
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 118606,
+          "sm_mhz": 1980,
+          "temp_c": 35
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 122277,
+          "sm_mhz": 1980,
+          "temp_c": 32
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 118844,
+          "sm_mhz": 1980,
+          "temp_c": 32
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 117666,
+          "sm_mhz": 1980,
+          "temp_c": 35
+        },
+        {
+          "busy_pct": 2,
+          "mem_mhz": 2619,
+          "power_mw": 123759,
+          "sm_mhz": 1980,
+          "temp_c": 37
+        },
+        {
+          "busy_pct": 2,
+          "mem_mhz": 2619,
+          "power_mw": 120461,
+          "sm_mhz": 1980,
+          "temp_c": 33
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 137030,
+          "sm_mhz": 1980,
+          "temp_c": 32
+        }
+      ],
+      "case": "end",
+      "wall_s": 15.55
+    }
+  ],
+  "seconds": 15.765,
+  "seed": 4820,
+  "stage": "switches",
+  "start_utc": "2026-12-30T05:17:07.132567+00:00",
+  "trials": 9,
+  "verified": true
+}

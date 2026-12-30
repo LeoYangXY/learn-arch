@@ -2,50 +2,43 @@
 
 **一道贯穿全书的问题**：一层 MoE 的 All-to-All 慢了。你手上有一次改专家放置的机会，也能给下一代芯片增加请求槽、注入带宽或交换端口。什么证据能让你排除其中两项？如果换成另一批 token，结论还成立吗？
 
-这是一套面向有算子、编译或通信经验的工程师的中文自学讲义。目标是能独立提出并评审从执行核心、存储和同步协议到整个 scale-up 域的设计。**68 讲，7 个阶段，24 个实验入口，17 组研读记录，4 份原文伴读。** 主线从数字和硬件动作推到公式，不要求预修微积分。
+把自己当成能决定指令、芯片和整柜接线的架构师。你要给出两份东西：一套能按时交付的机器，以及一个会让你撤回提案的反例。全课分七个阶段，**68 讲讲主线，44 篇专题展开机制，4 个案例做完整决策**。数字从硬件动作一步步推出来，不要求预修微积分。
 
-[从第 01 讲开始](00-foundations/01.md) · [数学随查](00-foundations/math.md) · [闭卷关卡](exercises/checkpoints.md) · [设计评审模板](exercises/design-review.md) · [如何核对资料](references/README.md)
+[入门与数学随查](00-foundations/math.md) · [从第 01 讲开始](00-foundations/01.md) · [闭卷关卡](exercises/checkpoints.md) · [设计评审模板](exercises/design-review.md)
 
 ## 怎么学
 
-第一次先按顺序读 01–08。每讲先遮住解答，在纸上预测哪项改动会有效，写出单位与一个会推翻自己的结果，再运行实验。每四讲为一个学习单元；每阶段结束做一道[迁移题](exercises/checkpoints.md)。一周一个单元可走 17 周，遇到协议或证明可以拆成两周。不要把看懂算式和能独立重建模型混在一起。
+若位、地址、线程和设备还对不上，先用[入门衔接](00-foundations/math.md)手算一次进位、一次加载和一次跨卡交接。有算子、编译或通信经验可以直接进第 01 讲。
 
-如果想先判断这门课是否切中自己的问题，用这条短线做一次诊断：[04 从 token 建矩阵](00-foundations/04.md) → [35 切面能否解释](04-interconnection/35.md) → [52 复制哪个专家](05-communication/52.md) → [67 为什么方案会翻转](06-scale-up/67.md) → [68 用分波挑战加端口](06-scale-up/68.md)。然后回到主线补齐它依赖的机制。
+**完整路线**：每四讲为一组。读到组末，点页底的“完整路线”进入专题和案例，最后一篇会带回下一组。按讲号直跳则只读主线。每组用一到三周，按两周一组约 34 周。第一遍跟着算，第二遍遮住答案，改变一个条件，先预测结论会不会翻转。每阶段末做一道[闭卷关卡](exercises/checkpoints.md)。所有输入、推导、例题和答案都在本地 Markdown 里，包括第 08 讲的双卡计时记录。
 
-所有命令在仓库根目录运行。常规实验只需要 Python 3.10+ 标准库，不需要 GPU。每个实验文件内有可改的输入或命令行参数。第 08 讲提供真实双卡样本供离线回放，只有显式指定 `--run` 才需要支持 CUDA 的 PyTorch 和两张可用的卡。
+**超节点诊断路线**：用 [DeepSeek-V4.1-Flash 的一条请求](06-scale-up/60.md)试试能回答几层问题。派工如何变成[方向矩阵](00-foundations/04.md)？[槽位和通知](03-memory-model/31.md)够不够？[割面](04-interconnection/35.md)和[双岛通信栈](topics/current-collectives.md)怎样共同决定完成时间？[复制谁](05-communication/52.md)能让[冷热交接](case-studies/deepseek-v4.1-flash.md)按时？最后做[四轮评审](06-scale-up/65.md)。短线用于找薄弱环节，不替代完整路线。
 
-```bash
-python3 labs/01.py
-python3 labs/04.py --matrix
-python3 labs/07.py --csv labs/data/pair-c2.csv --fit 2 4
-python3 labs/65.py --stress
-python3 labs/68.py --link-eff 0.95 --tile-eff 0.80
-python3 -m unittest discover -s tests
-```
-
-**主干与查阅的分界**：先掌握每讲的因果关系、必要条件和反例。具体 GPU 代际的调度限制、协议瞬态表、DRAM 时序常数、SerDes 编码字段、厂商版本差异，在需要验证这些前提时再查。研读记录标注了具体页段和外推边界，讲义不是对所有教材和手册的逐页翻译。文中的合成规格、文献报告值与本仓库实测按来源区分。
+**必须会推**：谁生产、谁消费、谁占资源、每条边至少有多少工作、最后一项何时完成、哪种错误会推翻结果。**可以查**：具体代际的容量、指令编码、协议字段、产品状态和历史机器参数。讲义给出算例需要的值，真实设计要换成自己交付版本的条件。
 
 ## 第一阶段 · 定量分析
 
-**过关**：拿到一段通算重叠的时间线，能给出性能下界，反推硬件规格，并构造一个让原归因失效的对照实验。
+**过关**：拿到一段通算重叠的时间线，能给出性能下界，反推硬件规格，并构造一个让原归因失效的纸上对照。
 
 ### 从时间线到资源需求
 
-- [01 要不要给下一代芯片加一个通信处理器？](00-foundations/01.md) · [局部加速与反事实](labs/01.py)
-- [02 128 GB/s 的通路为什么 64 个在途请求不够？](00-foundations/02.md) · [Little 定律与有限窗口](labs/02.py)
-- [03 两条流都在忙，为什么层延迟不是两者取大？](00-foundations/03.md) · [依赖图与双缓冲](labs/03.py)
-- [04 把 MoE 路由结果变成一张硬件需求单](00-foundations/04.md) · [保持行列和，改变切面流量](labs/04.py)
+- [01 要不要给下一代芯片加一个通信处理器？](00-foundations/01.md)
+- [02 128 GB/s 的通路为什么 64 个在途请求不够？](00-foundations/02.md)
+- [03 两条流都在忙，为什么层延迟不是两者取大？](00-foundations/03.md)
+- [04 把 MoE 路由结果变成一张硬件需求单](00-foundations/04.md)
 
-[研读 01–04](references/01-04.md) · [伴读：Hennessy 与 Patterson《计算机体系结构：量化研究方法》第 5 版第 1 章](case-studies/quantitative-design.md)
+专题：[同一张网格，三种并行编排](topics/parallel-models.md) · [划分、局部性与多余工作](topics/parallel-performance.md)
 
 ### 从模型到可以签字的证据
 
-- [05 明明是 GEMM，为什么矩阵峰值翻倍几乎没用？](00-foundations/05.md) · [多级 Roofline](labs/05.py)
-- [06 利用率只有 80%，为什么还会有人等八倍时间？](00-foundations/06.md) · [排队与同步尾部](labs/06.py)
-- [07 还没有下一代芯片，怎么知道模型不是在自说自话？](00-foundations/07.md) · [校准与留出检验](labs/07.py)
-- [08 一份应该拒绝签字的双卡带宽报告](00-foundations/08.md) · [可选实机实验](labs/08.py)
+- [05 明明是 GEMM，为什么矩阵峰值翻倍几乎没用？](00-foundations/05.md)
+- [06 利用率只有 80%，为什么还会有人等八倍时间？](00-foundations/06.md)
+- [07 还没有下一代芯片，怎么知道模型不是在自说自话？](00-foundations/07.md)
+- [08 一份应该拒绝签字的双卡带宽报告](00-foundations/08.md)
 
-[研读 05–08](references/05-08.md) · [两次拷贝一批的原始样本](labs/data/pair-c2.csv) · [八次一批的样本](labs/data/pair-c8.csv)
+专题：[技术趋势、成本与测量口径](topics/quantitative-design.md) · [固定规模、时间还是内存](topics/workload-scaling.md) · [宿主调度与进程切换](topics/os-scheduling.md)
+
+案例：[一柜 AI 超节点，贵 8 万元的那台值得买吗？](case-studies/quantitative-design.md)
 
 ## 第二阶段 · 处理器微架构与并行执行
 
@@ -58,7 +51,9 @@ python3 -m unittest discover -s tests
 - [11 乱序执行，按序负责：窗口、ROB、LSQ 与精确异常](01-microarchitecture/11.md)
 - [12 分支预测、推测恢复与指令级并行的上限](01-microarchitecture/12.md)
 
-[实验 09：指令时序与重放](labs/09.py) · [研读 09–12](references/09-12.md) · [伴读：Tomasulo 1967 原论文](case-studies/tomasulo.md)
+专题：[指令集、编码与编译器](topics/isa-design.md) · [多周期流水、VLIW 与 EPIC](topics/static-scheduling.md) · [宽发射、动态消歧与 SMT](topics/wide-core.md)
+
+案例：[Tomasulo：没有寄存器肯收的 12，为什么还要上总线？](case-studies/tomasulo.md)
 
 ### 从并行线程到矩阵阵列
 
@@ -67,7 +62,7 @@ python3 -m unittest discover -s tests
 - [15 寄存器文件怎么供数：端口、分 bank 与操作数收集](01-microarchitecture/15.md)
 - [16 空间阵列与脉动阵列：把哪一维铺在硅上](01-microarchitecture/16.md)
 
-[实验 13：执行掩码、调度与阵列形状](labs/13.py) · [研读 13–16](references/13-16.md)
+专题：[整数、浮点与累加电路](topics/arithmetic.md) · [循环依赖与向量化](topics/vectorization.md) · [从向量机到科学计算](topics/scientific-parallelism.md) · [从实时 DSP 到领域专用芯片](topics/domain-chips.md)
 
 ## 第三阶段 · 存储层次与数据流
 
@@ -80,7 +75,7 @@ python3 -m unittest discover -s tests
 - [19 把转置搬进 SRAM，为什么还在排队？](02-memory-hierarchy/19.md)
 - [20 同一个指针到了另一台设备，谁来翻译、谁来撤销？](02-memory-hierarchy/20.md)
 
-[实验 17：缓存、MSHR、bank 和地址翻译](labs/17.py) · [研读 17–20](references/17-20.md)
+专题：[分配器、地址空间与虚拟机](topics/os-allocation.md) · [分页、置换与抖动](topics/os-paging.md) · [缓存优化与两阶段翻译](topics/cache-translation.md) · [多级存储控制器](topics/memory-design.md)
 
 ### 从 DRAM 命令到算法通信下界
 
@@ -89,7 +84,7 @@ python3 -m unittest discover -s tests
 - [23 矩阵乘法的一份数据要搬几次？](02-memory-hierarchy/23.md)
 - [24 不把注意力矩阵写出去：在线 softmax 与 FlashAttention](02-memory-hierarchy/24.md)
 
-[实验 21：DRAM 时间线、矩阵分块和在线归约](labs/21.py) · [研读 21–24](references/21-24.md)
+专题：[设备、文件与阵列读写](topics/os-io.md) · [整条路径的延迟容忍](topics/latency-tolerance.md)
 
 ## 第四阶段 · 内存语义、同步与进展
 
@@ -102,7 +97,9 @@ python3 -m unittest discover -s tests
 - [27 从 SWMR 到嗅探式 MSI、MESI：两个独立计数器为什么互相拖慢](03-memory-model/27.md)
 - [28 目录一致性：少问了谁，多等了哪一跳](03-memory-model/28.md)
 
-[实验 25：枚举读值和状态转移](labs/25.py) · [研读 25–28](references/25-28.md)
+专题：[多核吞吐为何饱和](topics/multicore.md) · [弱序与语言契约](topics/ordering.md) · [更新还是失效](topics/sharing-cost.md) · [总线、嗅探与在途请求](topics/snoop-system.md)
+
+继续追一个写者：[协议瞬态与活性](topics/coherence-machines.md) · [分布式目录与多级组织](topics/directory-scale.md)
 
 ### GPU、DMA 与跨卡交接
 
@@ -111,7 +108,9 @@ python3 -m unittest discover -s tests
 - [31 跨卡门铃响了：哪一端可以读，哪一端可以重用？](03-memory-model/31.md)
 - [32 等通知的人占满了机器，谁来送通知？](03-memory-model/32.md)
 
-[实验 29：发布、复用与有界进展反例](labs/29.py) · [研读 29–32](references/29-32.md)
+专题：[线程、锁、条件变量与管程](topics/os-concurrency.md) · [一致性协议放在哪一层](topics/protocol-placement.md) · [异构一致性与形式验证](topics/heterogeneous-memory.md) · [多租户隔离和显存移交](topics/os-isolation.md)
+
+跨代推演：[从 Volta、Hopper 到 Blackwell、Rubin，哪些片上资源不能互借？](topics/current-gpu.md)
 
 ## 第五阶段 · 互连网络与交换芯片
 
@@ -124,7 +123,7 @@ python3 -m unittest discover -s tests
 - [35 专家都很忙，为什么一根线更忙：逐面算下界](04-interconnection/35.md)
 - [36 同一张网怎样选路：最忙的链路与最后到的包](04-interconnection/36.md)
 
-[实验 33：包、方向割与路由分配](labs/33.py) · [研读 33–36](references/33-36.md)
+专题：[从板线预算到蝶形网络容量](topics/network-capacity.md) · [拓扑变换、静态与自适应选路](topics/topology-routing.md)
 
 ### 一个包穿过交换机的过程
 
@@ -133,16 +132,18 @@ python3 -m unittest discover -s tests
 - [39 明明有空输出，为何不发：队头阻塞、VOQ 与 iSLIP](04-interconnection/39.md)
 - [40 等谁先松手：从通道依赖图到整机死锁](04-interconnection/40.md)
 
-[实验 37：逐拍流控、匹配与循环等待](labs/37.py) · [研读 37–40](references/37-40.md)
+专题：[交换数据通路与匹配电路](topics/switch-datapath.md) · [拥塞、服务保证和混部隔离](topics/network-qos.md) · [端点差错恢复和重放](topics/reliable-endpoints.md)
 
 ### 从片内到机柜的拓扑选择
 
 - [41 一颗交换芯片有多少口，能向作业承诺什么](04-interconnection/41.md)
 - [42 五个邻居口怎么花：全互连、环面与 Dragonfly](04-interconnection/42.md)
 - [43 从片上环、网格到两块裸片：一次读究竟走了几段](04-interconnection/43.md)
-- [44 把 130 TB/s 拆回端口：NVLink、NVSwitch 与 UALink 的口径](04-interconnection/44.md)
+- [44 从 130 到 260 TB/s：两代 NVL72 和 UALink 的口径](04-interconnection/44.md)
 
-[实验 41：端口、路径与多芯粒边界](labs/41.py) · [研读 41–44](references/41-44.md) · [伴读：TPU v4 物理设计与系统证据](case-studies/tpu-v4.md)
+专题：[节点和网络如何反过来限制彼此](topics/system-network.md) · [跨柜异构网与交付边界](topics/fabric-integration.md) · [网络分析、模拟与验收](topics/network-evaluation.md)
+
+案例：[TPU 8t、8i、8tx 与 8i Max：下一枚词元在等谁？](case-studies/tpu-v4.md)
 
 ## 第六阶段 · 集合通信与软硬件协同
 
@@ -155,7 +156,7 @@ python3 -m unittest discover -s tests
 - [47 把集合算法放回物理拓扑：分层、映射与多轨](05-communication/47.md)
 - [48 让交换机复制和求和：省下的流量换来了什么状态](05-communication/48.md)
 
-[实验 45：逐轮回放与网内状态](labs/45.py) · [研读 45–48](references/45-48.md)
+专题：[节点之间该传地址、发消息，还是把操作发过去？](topics/node-interface.md)
 
 ### 端点设计、通算融合和 MoE
 
@@ -164,7 +165,9 @@ python3 -m unittest discover -s tests
 - [51 跨卡流水的真实节拍：AllGather 没结束，矩阵乘法能算什么](05-communication/51.md)
 - [52 MoE 的两本账：一行数据跨几个域，最忙的专家算多少行](05-communication/52.md)
 
-[实验 49：零拷贝、通信核、流水和专家副本](labs/49.py) · [研读 49–52](references/49-52.md)
+专题：[给两个互连岛选 NCCL 通信路径，谁发令、谁推进、谁收尾？](topics/current-collectives.md)
+
+本机实测：[8×H20 的 NVLink：从地址选口到 56 条并发流](nvlink/README.md) · [模拟器与复测说明](nvlink/USAGE.md) · [独立验收和失败案例](nvlink/VALIDATION.md)
 
 ### 训练时谁和谁通信
 
@@ -173,7 +176,7 @@ python3 -m unittest discover -s tests
 - [55 把模型排成流水线：一份激活要等多久](05-communication/55.md)
 - [56 长序列放在哪里：从 SP、CP 到环形注意力与整机布线](05-communication/56.md)
 
-[实验 53：分片正确性、梯度、流水与环形注意力](labs/53.py) · [研读 53–56](references/53-56.md)
+专题：[分布式文件、重试和重复贡献](topics/os-distributed.md) · [崩溃一致性、日志与 SSD](topics/os-persistence.md)
 
 ## 第七阶段 · 从系统需求到整机评审
 
@@ -184,9 +187,11 @@ python3 -m unittest discover -s tests
 - [57 从一轮推理的形状算到乘法器和 HBM 的配比](06-scale-up/57.md)
 - [58 KV 缓存有三笔账：存得下、读得完、分得出去](06-scale-up/58.md)
 - [59 在线服务的时钟：动态批、排队和预填充解码分离](06-scale-up/59.md)
-- [60 拆开 DeepSeek-V3，反推超节点该包住谁](06-scale-up/60.md)
+- [60 DeepSeek-V4.1-Flash：从 890 B/token 到超节点边界](06-scale-up/60.md)
 
-[实验 57：精度、KV、在线批和 MoE](labs/57.py) · [研读 57–60](references/57-60.md) · [伴读：DeepSeek-V3 技术报告](case-studies/deepseek-v3.md)
+专题：[检查点和 KV 共用存储时的队列预算](topics/storage-queues.md)
+
+案例：[DeepSeek-V4.1-Flash 与 1214：一份长会话回来时，应该把钱花在显存、主机还是网络？](case-studies/deepseek-v4.1-flash.md)
 
 ### 面积、功耗、可靠性与验证
 
@@ -195,7 +200,7 @@ python3 -m unittest discover -s tests
 - [63 超节点 RAS：一张卡掉线，究竟丢了多少训练进度？](06-scale-up/63.md)
 - [64 从带宽除法到周期模拟：一条预测值多少钱？](06-scale-up/64.md)
 
-[实验 61：功耗、良率、恢复与模型精度](labs/61.py) · [研读 61–64](references/61-64.md)
+专题：[从一个柜到整座机房：虚拟化、供电、冷却与交付成本](topics/warehouse.md) · [复盘历代机器：哪些成本变化让旧选择重新成立？](topics/architecture-history.md)
 
 ### 毕业设计：一份 64 卡设计，四轮评审
 
@@ -204,4 +209,4 @@ python3 -m unittest discover -s tests
 - [67 唯一通过的方案，为什么仍不值得直接流片？](06-scale-up/67.md)
 - [68 把“应该加端口”变成一次可以否决的实验](06-scale-up/68.md)
 
-[实验 65：预算穷举](labs/65.py) · [实验 68：分波与同步](labs/68.py) · [共用模型](labs/supernode.py) · [研读 65–68](references/65-68.md) · [交付模板](exercises/design-review.md)
+合上讲义，先交[自己的评审意见](exercises/design-review.md)，再用[最后一关](exercises/checkpoints.md)检查：从可穷举的两路教学模型换回六路真实形状时，哪些参数、依赖和结论必须作废？

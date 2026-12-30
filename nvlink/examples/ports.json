@@ -1,0 +1,9 @@
+{
+  "kind": "ports",
+  "flows": [
+    {"src": 1, "dst": 0, "link": 4, "bytes": 7077888},
+    {"src": 2, "dst": 0, "link": 5, "bytes": 7077888},
+    {"src": 3, "dst": 0, "link": 17, "bytes": 7077888},
+    {"src": 4, "dst": 0, "link": 4, "bytes": 7077888}
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "kind": "bulk",
+  "flows": [
+    {"id": "a", "src": 0, "dst": 7, "bytes": 33554432},
+    {"id": "b", "src": 1, "dst": 7, "bytes": 33554432},
+    {"id": "c", "src": 2, "dst": 7, "bytes": 33554432},
+    {"id": "d", "src": 5, "dst": 7, "bytes": 33554432},
+    {"id": "side", "src": 5, "dst": 6, "mode": "sm_push", "bytes": 8388608, "release_us": 0}
+  ]
+}

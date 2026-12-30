@@ -1,0 +1,758 @@
+[
+  {
+    "group": 2,
+    "input_bytes": 3273138176,
+    "kib": {
+      "0": {
+        "rx": [
+          3196423
+        ],
+        "tx": [
+          3196426
+        ],
+        "wire_rx": [
+          4738869
+        ],
+        "wire_tx": [
+          4689178
+        ]
+      },
+      "1": {
+        "rx": [
+          3196426
+        ],
+        "tx": [
+          0
+        ],
+        "wire_rx": [
+          3989040
+        ],
+        "wire_tx": [
+          2529329
+        ]
+      },
+      "2": {
+        "rx": [
+          0
+        ],
+        "tx": [
+          0
+        ],
+        "wire_rx": [
+          307
+        ],
+        "wire_tx": [
+          308
+        ]
+      },
+      "3": {
+        "rx": [
+          0
+        ],
+        "tx": [
+          0
+        ],
+        "wire_rx": [
+          311
+        ],
+        "wire_tx": [
+          311
+        ]
+      },
+      "4": {
+        "rx": [
+          0
+        ],
+        "tx": [
+          0
+        ],
+        "wire_rx": [
+          310
+        ],
+        "wire_tx": [
+          308
+        ]
+      },
+      "5": {
+        "rx": [
+          0
+        ],
+        "tx": [
+          0
+        ],
+        "wire_rx": [
+          311
+        ],
+        "wire_tx": [
+          308
+        ]
+      },
+      "6": {
+        "rx": [
+          0
+        ],
+        "tx": [
+          0
+        ],
+        "wire_rx": [
+          309
+        ],
+        "wire_tx": [
+          311
+        ]
+      },
+      "7": {
+        "rx": [
+          0
+        ],
+        "tx": [
+          0
+        ],
+        "wire_rx": [
+          309
+        ],
+        "wire_tx": [
+          310
+        ]
+      }
+    },
+    "kind": "multicast_store",
+    "markers": [
+      "epoch_us=1798609696908489 group=2 kind=- phase=setup.begin",
+      "epoch_us=1798609697218597 group=2 kind=- phase=setup.end",
+      "epoch_us=1798609697218615 group=2 kind=multicast_store phase=sweep.begin",
+      "epoch_us=1798609697254590 group=2 kind=multicast_store phase=sweep.end",
+      "epoch_us=1798609697283490 group=2 kind=- phase=teardown.end"
+    ]
+  },
+  {
+    "group": 2,
+    "input_bytes": 3273138176,
+    "kib": {
+      "0": {
+        "rx": [
+          3196425
+        ],
+        "tx": [
+          3196422
+        ],
+        "wire_rx": [
+          4493860
+        ],
+        "wire_tx": [
+          4477287
+        ]
+      },
+      "1": {
+        "rx": [
+          0
+        ],
+        "tx": [
+          3196425
+        ],
+        "wire_rx": [
+          3025700
+        ],
+        "wire_tx": [
+          3899161
+        ]
+      },
+      "2": {
+        "rx": [
+          0
+        ],
+        "tx": [
+          0
+        ],
+        "wire_rx": [
+          465
+        ],
+        "wire_tx": [
+          468
+        ]
+      },
+      "3": {
+        "rx": [
+          0
+        ],
+        "tx": [
+          0
+        ],
+        "wire_rx": [
+          465
+        ],
+        "wire_tx": [
+          466
+        ]
+      },
+      "4": {
+        "rx": [
+          0
+        ],
+        "tx": [
+          0
+        ],
+        "wire_rx": [
+          466
+        ],
+        "wire_tx": [
+          466
+        ]
+      },
+      "5": {
+        "rx": [
+          0
+        ],
+        "tx": [
+          0
+        ],
+        "wire_rx": [
+          465
+        ],
+        "wire_tx": [
+          464
+        ]
+      },
+      "6": {
+        "rx": [
+          0
+        ],
+        "tx": [
+          0
+        ],
+        "wire_rx": [
+          466
+        ],
+        "wire_tx": [
+          467
+        ]
+      },
+      "7": {
+        "rx": [
+          0
+        ],
+        "tx": [
+          0
+        ],
+        "wire_rx": [
+          466
+        ],
+        "wire_tx": [
+          468
+        ]
+      }
+    },
+    "kind": "ld_reduce_add",
+    "markers": [
+      "epoch_us=1798609700896989 group=2 kind=- phase=setup.begin",
+      "epoch_us=1798609701334594 group=2 kind=- phase=setup.end",
+      "epoch_us=1798609701334612 group=2 kind=ld_reduce_add phase=sweep.begin",
+      "epoch_us=1798609701369908 group=2 kind=ld_reduce_add phase=sweep.end",
+      "epoch_us=1798609701398529 group=2 kind=- phase=teardown.end"
+    ]
+  },
+  {
+    "group": 4,
+    "input_bytes": 3273138176,
+    "kib": {
+      "0": {
+        "rx": [
+          3196423
+        ],
+        "tx": [
+          3196426
+        ],
+        "wire_rx": [
+          6036683
+        ],
+        "wire_tx": [
+          5653762
+        ]
+      },
+      "1": {
+        "rx": [
+          3196422
+        ],
+        "tx": [
+          0
+        ],
+        "wire_rx": [
+          4223234
+        ],
+        "wire_tx": [
+          2485354
+        ]
+      },
+      "2": {
+        "rx": [
+          3196424
+        ],
+        "tx": [
+          0
+        ],
+        "wire_rx": [
+          4219625
+        ],
+        "wire_tx": [
+          2487868
+        ]
+      },
+      "3": {
+        "rx": [
+          3196425
+        ],
+        "tx": [
+          0
+        ],
+        "wire_rx": [
+          4219654
+        ],
+        "wire_tx": [
+          2483736
+        ]
+      },
+      "4": {
+        "rx": [
+          0
+        ],
+        "tx": [
+          0
+        ],
+        "wire_rx": [
+          467
+        ],
+        "wire_tx": [
+          466
+        ]
+      },
+      "5": {
+        "rx": [
+          0
+        ],
+        "tx": [
+          0
+        ],
+        "wire_rx": [
+          465
+        ],
+        "wire_tx": [
+          466
+        ]
+      },
+      "6": {
+        "rx": [
+          0
+        ],
+        "tx": [
+          0
+        ],
+        "wire_rx": [
+          467
+        ],
+        "wire_tx": [
+          465
+        ]
+      },
+      "7": {
+        "rx": [
+          0
+        ],
+        "tx": [
+          0
+        ],
+        "wire_rx": [
+          466
+        ],
+        "wire_tx": [
+          466
+        ]
+      }
+    },
+    "kind": "multicast_store",
+    "markers": [
+      "epoch_us=1798609704554506 group=4 kind=- phase=setup.begin",
+      "epoch_us=1798609705269230 group=4 kind=- phase=setup.end",
+      "epoch_us=1798609705269250 group=4 kind=multicast_store phase=sweep.begin",
+      "epoch_us=1798609705353526 group=4 kind=multicast_store phase=sweep.end",
+      "epoch_us=1798609705382495 group=4 kind=- phase=teardown.end"
+    ]
+  },
+  {
+    "group": 4,
+    "input_bytes": 3273138176,
+    "kib": {
+      "0": {
+        "rx": [
+          3196425
+        ],
+        "tx": [
+          3196422
+        ],
+        "wire_rx": [
+          6748547
+        ],
+        "wire_tx": [
+          6203338
+        ]
+      },
+      "1": {
+        "rx": [
+          0
+        ],
+        "tx": [
+          3196423
+        ],
+        "wire_rx": [
+          3400456
+        ],
+        "wire_tx": [
+          4374863
+        ]
+      },
+      "2": {
+        "rx": [
+          0
+        ],
+        "tx": [
+          3196423
+        ],
+        "wire_rx": [
+          3574869
+        ],
+        "wire_tx": [
+          4368680
+        ]
+      },
+      "3": {
+        "rx": [
+          0
+        ],
+        "tx": [
+          3196421
+        ],
+        "wire_rx": [
+          3466712
+        ],
+        "wire_tx": [
+          4372839
+        ]
+      },
+      "4": {
+        "rx": [
+          0
+        ],
+        "tx": [
+          0
+        ],
+        "wire_rx": [
+          459
+        ],
+        "wire_tx": [
+          460
+        ]
+      },
+      "5": {
+        "rx": [
+          0
+        ],
+        "tx": [
+          0
+        ],
+        "wire_rx": [
+          462
+        ],
+        "wire_tx": [
+          457
+        ]
+      },
+      "6": {
+        "rx": [
+          0
+        ],
+        "tx": [
+          0
+        ],
+        "wire_rx": [
+          464
+        ],
+        "wire_tx": [
+          459
+        ]
+      },
+      "7": {
+        "rx": [
+          0
+        ],
+        "tx": [
+          0
+        ],
+        "wire_rx": [
+          461
+        ],
+        "wire_tx": [
+          459
+        ]
+      }
+    },
+    "kind": "ld_reduce_add",
+    "markers": [
+      "epoch_us=1798609708455342 group=4 kind=- phase=setup.begin",
+      "epoch_us=1798609709235406 group=4 kind=- phase=setup.end",
+      "epoch_us=1798609709235423 group=4 kind=ld_reduce_add phase=sweep.begin",
+      "epoch_us=1798609709293581 group=4 kind=ld_reduce_add phase=sweep.end",
+      "epoch_us=1798609709322498 group=4 kind=- phase=teardown.end"
+    ]
+  },
+  {
+    "group": 8,
+    "input_bytes": 3273138176,
+    "kib": {
+      "0": {
+        "rx": [
+          3196423
+        ],
+        "tx": [
+          3196426
+        ],
+        "wire_rx": [
+          7140136
+        ],
+        "wire_tx": [
+          6238714
+        ]
+      },
+      "1": {
+        "rx": [
+          3196426
+        ],
+        "tx": [
+          0
+        ],
+        "wire_rx": [
+          4467173
+        ],
+        "wire_tx": [
+          2452567
+        ]
+      },
+      "2": {
+        "rx": [
+          3196424
+        ],
+        "tx": [
+          0
+        ],
+        "wire_rx": [
+          4470988
+        ],
+        "wire_tx": [
+          2453795
+        ]
+      },
+      "3": {
+        "rx": [
+          3196423
+        ],
+        "tx": [
+          0
+        ],
+        "wire_rx": [
+          4468837
+        ],
+        "wire_tx": [
+          2452703
+        ]
+      },
+      "4": {
+        "rx": [
+          3196425
+        ],
+        "tx": [
+          0
+        ],
+        "wire_rx": [
+          4468638
+        ],
+        "wire_tx": [
+          2452190
+        ]
+      },
+      "5": {
+        "rx": [
+          3196423
+        ],
+        "tx": [
+          0
+        ],
+        "wire_rx": [
+          4466940
+        ],
+        "wire_tx": [
+          2453056
+        ]
+      },
+      "6": {
+        "rx": [
+          3196426
+        ],
+        "tx": [
+          0
+        ],
+        "wire_rx": [
+          4464644
+        ],
+        "wire_tx": [
+          2453569
+        ]
+      },
+      "7": {
+        "rx": [
+          3196423
+        ],
+        "tx": [
+          0
+        ],
+        "wire_rx": [
+          4465590
+        ],
+        "wire_tx": [
+          2453453
+        ]
+      }
+    },
+    "kind": "multicast_store",
+    "markers": [
+      "epoch_us=1798609712594509 group=8 kind=- phase=setup.begin",
+      "epoch_us=1798609713575730 group=8 kind=- phase=setup.end",
+      "epoch_us=1798609713575752 group=8 kind=multicast_store phase=sweep.begin",
+      "epoch_us=1798609713669977 group=8 kind=multicast_store phase=sweep.end",
+      "epoch_us=1798609713700495 group=8 kind=- phase=teardown.end"
+    ]
+  },
+  {
+    "group": 8,
+    "input_bytes": 3273138176,
+    "kib": {
+      "0": {
+        "rx": [
+          3196425
+        ],
+        "tx": [
+          3196422
+        ],
+        "wire_rx": [
+          7722019
+        ],
+        "wire_tx": [
+          6699991
+        ]
+      },
+      "1": {
+        "rx": [
+          0
+        ],
+        "tx": [
+          3196425
+        ],
+        "wire_rx": [
+          3630229
+        ],
+        "wire_tx": [
+          4598453
+        ]
+      },
+      "2": {
+        "rx": [
+          0
+        ],
+        "tx": [
+          3196425
+        ],
+        "wire_rx": [
+          3631393
+        ],
+        "wire_tx": [
+          4595994
+        ]
+      },
+      "3": {
+        "rx": [
+          0
+        ],
+        "tx": [
+          3196427
+        ],
+        "wire_rx": [
+          3638626
+        ],
+        "wire_tx": [
+          4598319
+        ]
+      },
+      "4": {
+        "rx": [
+          0
+        ],
+        "tx": [
+          3196422
+        ],
+        "wire_rx": [
+          3669766
+        ],
+        "wire_tx": [
+          4597971
+        ]
+      },
+      "5": {
+        "rx": [
+          0
+        ],
+        "tx": [
+          3196424
+        ],
+        "wire_rx": [
+          3753518
+        ],
+        "wire_tx": [
+          4597029
+        ]
+      },
+      "6": {
+        "rx": [
+          0
+        ],
+        "tx": [
+          3196423
+        ],
+        "wire_rx": [
+          3751672
+        ],
+        "wire_tx": [
+          4596255
+        ]
+      },
+      "7": {
+        "rx": [
+          0
+        ],
+        "tx": [
+          3196428
+        ],
+        "wire_rx": [
+          3637555
+        ],
+        "wire_tx": [
+          4597930
+        ]
+      }
+    },
+    "kind": "ld_reduce_add",
+    "markers": [
+      "epoch_us=1798609716173480 group=8 kind=- phase=setup.begin",
+      "epoch_us=1798609717171421 group=8 kind=- phase=setup.end",
+      "epoch_us=1798609717171437 group=8 kind=ld_reduce_add phase=sweep.begin",
+      "epoch_us=1798609717276509 group=8 kind=ld_reduce_add phase=sweep.end",
+      "epoch_us=1798609717307494 group=8 kind=- phase=teardown.end"
+    ]
+  }
+]

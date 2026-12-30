@@ -1,0 +1,1071 @@
+{
+  "devices": [
+    {
+      "bdf": "00000000:03:00.0",
+      "gpu": 0,
+      "links": [
+        {
+          "link": 0,
+          "nvml_version": 6,
+          "port": 47,
+          "smi_gbps": 26.562,
+          "switch": "00000000:4A:00.0"
+        },
+        {
+          "link": 1,
+          "nvml_version": 6,
+          "port": 46,
+          "smi_gbps": 26.562,
+          "switch": "00000000:4A:00.0"
+        },
+        {
+          "link": 2,
+          "nvml_version": 6,
+          "port": 50,
+          "smi_gbps": 26.562,
+          "switch": "00000000:48:00.0"
+        },
+        {
+          "link": 3,
+          "nvml_version": 6,
+          "port": 51,
+          "smi_gbps": 26.562,
+          "switch": "00000000:48:00.0"
+        },
+        {
+          "link": 4,
+          "nvml_version": 6,
+          "port": 43,
+          "smi_gbps": 26.562,
+          "switch": "00000000:4A:00.0"
+        },
+        {
+          "link": 5,
+          "nvml_version": 6,
+          "port": 42,
+          "smi_gbps": 26.562,
+          "switch": "00000000:4A:00.0"
+        },
+        {
+          "link": 6,
+          "nvml_version": 6,
+          "port": 3,
+          "smi_gbps": 26.562,
+          "switch": "00000000:49:00.0"
+        },
+        {
+          "link": 7,
+          "nvml_version": 6,
+          "port": 2,
+          "smi_gbps": 26.562,
+          "switch": "00000000:49:00.0"
+        },
+        {
+          "link": 8,
+          "nvml_version": 6,
+          "port": 33,
+          "smi_gbps": 26.562,
+          "switch": "00000000:47:00.0"
+        },
+        {
+          "link": 9,
+          "nvml_version": 6,
+          "port": 32,
+          "smi_gbps": 26.562,
+          "switch": "00000000:47:00.0"
+        },
+        {
+          "link": 10,
+          "nvml_version": 6,
+          "port": 53,
+          "smi_gbps": 26.562,
+          "switch": "00000000:48:00.0"
+        },
+        {
+          "link": 11,
+          "nvml_version": 6,
+          "port": 35,
+          "smi_gbps": 26.562,
+          "switch": "00000000:49:00.0"
+        },
+        {
+          "link": 12,
+          "nvml_version": 6,
+          "port": 37,
+          "smi_gbps": 26.562,
+          "switch": "00000000:47:00.0"
+        },
+        {
+          "link": 13,
+          "nvml_version": 6,
+          "port": 36,
+          "smi_gbps": 26.562,
+          "switch": "00000000:47:00.0"
+        },
+        {
+          "link": 14,
+          "nvml_version": 6,
+          "port": 62,
+          "smi_gbps": 26.562,
+          "switch": "00000000:48:00.0"
+        },
+        {
+          "link": 15,
+          "nvml_version": 6,
+          "port": 63,
+          "smi_gbps": 26.562,
+          "switch": "00000000:48:00.0"
+        },
+        {
+          "link": 16,
+          "nvml_version": 6,
+          "port": 38,
+          "smi_gbps": 26.562,
+          "switch": "00000000:49:00.0"
+        },
+        {
+          "link": 17,
+          "nvml_version": 6,
+          "port": 39,
+          "smi_gbps": 26.562,
+          "switch": "00000000:49:00.0"
+        }
+      ],
+      "memory_bytes": 102625181696
+    },
+    {
+      "bdf": "00000000:16:00.0",
+      "gpu": 1,
+      "links": [
+        {
+          "link": 0,
+          "nvml_version": 6,
+          "port": 36,
+          "smi_gbps": 26.562,
+          "switch": "00000000:48:00.0"
+        },
+        {
+          "link": 1,
+          "nvml_version": 6,
+          "port": 37,
+          "smi_gbps": 26.562,
+          "switch": "00000000:48:00.0"
+        },
+        {
+          "link": 2,
+          "nvml_version": 6,
+          "port": 40,
+          "smi_gbps": 26.562,
+          "switch": "00000000:47:00.0"
+        },
+        {
+          "link": 3,
+          "nvml_version": 6,
+          "port": 41,
+          "smi_gbps": 26.562,
+          "switch": "00000000:47:00.0"
+        },
+        {
+          "link": 4,
+          "nvml_version": 6,
+          "port": 58,
+          "smi_gbps": 26.562,
+          "switch": "00000000:4A:00.0"
+        },
+        {
+          "link": 5,
+          "nvml_version": 6,
+          "port": 59,
+          "smi_gbps": 26.562,
+          "switch": "00000000:4A:00.0"
+        },
+        {
+          "link": 6,
+          "nvml_version": 6,
+          "port": 62,
+          "smi_gbps": 26.562,
+          "switch": "00000000:49:00.0"
+        },
+        {
+          "link": 7,
+          "nvml_version": 6,
+          "port": 63,
+          "smi_gbps": 26.562,
+          "switch": "00000000:49:00.0"
+        },
+        {
+          "link": 8,
+          "nvml_version": 6,
+          "port": 63,
+          "smi_gbps": 26.562,
+          "switch": "00000000:4A:00.0"
+        },
+        {
+          "link": 9,
+          "nvml_version": 6,
+          "port": 62,
+          "smi_gbps": 26.562,
+          "switch": "00000000:4A:00.0"
+        },
+        {
+          "link": 10,
+          "nvml_version": 6,
+          "port": 45,
+          "smi_gbps": 26.562,
+          "switch": "00000000:49:00.0"
+        },
+        {
+          "link": 11,
+          "nvml_version": 6,
+          "port": 40,
+          "smi_gbps": 26.562,
+          "switch": "00000000:48:00.0"
+        },
+        {
+          "link": 12,
+          "nvml_version": 6,
+          "port": 44,
+          "smi_gbps": 26.562,
+          "switch": "00000000:47:00.0"
+        },
+        {
+          "link": 13,
+          "nvml_version": 6,
+          "port": 45,
+          "smi_gbps": 26.562,
+          "switch": "00000000:47:00.0"
+        },
+        {
+          "link": 14,
+          "nvml_version": 6,
+          "port": 43,
+          "smi_gbps": 26.562,
+          "switch": "00000000:49:00.0"
+        },
+        {
+          "link": 15,
+          "nvml_version": 6,
+          "port": 42,
+          "smi_gbps": 26.562,
+          "switch": "00000000:49:00.0"
+        },
+        {
+          "link": 16,
+          "nvml_version": 6,
+          "port": 46,
+          "smi_gbps": 26.562,
+          "switch": "00000000:48:00.0"
+        },
+        {
+          "link": 17,
+          "nvml_version": 6,
+          "port": 47,
+          "smi_gbps": 26.562,
+          "switch": "00000000:48:00.0"
+        }
+      ],
+      "memory_bytes": 102625181696
+    },
+    {
+      "bdf": "00000000:1C:00.0",
+      "gpu": 2,
+      "links": [
+        {
+          "link": 0,
+          "nvml_version": 6,
+          "port": 61,
+          "smi_gbps": 26.562,
+          "switch": "00000000:4A:00.0"
+        },
+        {
+          "link": 1,
+          "nvml_version": 6,
+          "port": 60,
+          "smi_gbps": 26.562,
+          "switch": "00000000:4A:00.0"
+        },
+        {
+          "link": 2,
+          "nvml_version": 6,
+          "port": 39,
+          "smi_gbps": 26.562,
+          "switch": "00000000:48:00.0"
+        },
+        {
+          "link": 3,
+          "nvml_version": 6,
+          "port": 38,
+          "smi_gbps": 26.562,
+          "switch": "00000000:48:00.0"
+        },
+        {
+          "link": 4,
+          "nvml_version": 6,
+          "port": 57,
+          "smi_gbps": 26.562,
+          "switch": "00000000:4A:00.0"
+        },
+        {
+          "link": 5,
+          "nvml_version": 6,
+          "port": 56,
+          "smi_gbps": 26.562,
+          "switch": "00000000:4A:00.0"
+        },
+        {
+          "link": 6,
+          "nvml_version": 6,
+          "port": 53,
+          "smi_gbps": 26.562,
+          "switch": "00000000:47:00.0"
+        },
+        {
+          "link": 7,
+          "nvml_version": 6,
+          "port": 52,
+          "smi_gbps": 26.562,
+          "switch": "00000000:47:00.0"
+        },
+        {
+          "link": 8,
+          "nvml_version": 6,
+          "port": 50,
+          "smi_gbps": 26.562,
+          "switch": "00000000:49:00.0"
+        },
+        {
+          "link": 9,
+          "nvml_version": 6,
+          "port": 51,
+          "smi_gbps": 26.562,
+          "switch": "00000000:49:00.0"
+        },
+        {
+          "link": 10,
+          "nvml_version": 6,
+          "port": 33,
+          "smi_gbps": 26.562,
+          "switch": "00000000:48:00.0"
+        },
+        {
+          "link": 11,
+          "nvml_version": 6,
+          "port": 52,
+          "smi_gbps": 26.562,
+          "switch": "00000000:49:00.0"
+        },
+        {
+          "link": 12,
+          "nvml_version": 6,
+          "port": 49,
+          "smi_gbps": 26.562,
+          "switch": "00000000:47:00.0"
+        },
+        {
+          "link": 13,
+          "nvml_version": 6,
+          "port": 48,
+          "smi_gbps": 26.562,
+          "switch": "00000000:47:00.0"
+        },
+        {
+          "link": 14,
+          "nvml_version": 6,
+          "port": 16,
+          "smi_gbps": 26.562,
+          "switch": "00000000:49:00.0"
+        },
+        {
+          "link": 15,
+          "nvml_version": 6,
+          "port": 17,
+          "smi_gbps": 26.562,
+          "switch": "00000000:49:00.0"
+        },
+        {
+          "link": 16,
+          "nvml_version": 6,
+          "port": 1,
+          "smi_gbps": 26.562,
+          "switch": "00000000:48:00.0"
+        },
+        {
+          "link": 17,
+          "nvml_version": 6,
+          "port": 0,
+          "smi_gbps": 26.562,
+          "switch": "00000000:48:00.0"
+        }
+      ],
+      "memory_bytes": 102625181696
+    },
+    {
+      "bdf": "00000000:2E:00.0",
+      "gpu": 3,
+      "links": [
+        {
+          "link": 0,
+          "nvml_version": 6,
+          "port": 46,
+          "smi_gbps": 26.562,
+          "switch": "00000000:49:00.0"
+        },
+        {
+          "link": 1,
+          "nvml_version": 6,
+          "port": 47,
+          "smi_gbps": 26.562,
+          "switch": "00000000:49:00.0"
+        },
+        {
+          "link": 2,
+          "nvml_version": 6,
+          "port": 2,
+          "smi_gbps": 26.562,
+          "switch": "00000000:48:00.0"
+        },
+        {
+          "link": 3,
+          "nvml_version": 6,
+          "port": 3,
+          "smi_gbps": 26.562,
+          "switch": "00000000:48:00.0"
+        },
+        {
+          "link": 4,
+          "nvml_version": 6,
+          "port": 41,
+          "smi_gbps": 26.562,
+          "switch": "00000000:49:00.0"
+        },
+        {
+          "link": 5,
+          "nvml_version": 6,
+          "port": 40,
+          "smi_gbps": 26.562,
+          "switch": "00000000:49:00.0"
+        },
+        {
+          "link": 6,
+          "nvml_version": 6,
+          "port": 5,
+          "smi_gbps": 26.562,
+          "switch": "00000000:48:00.0"
+        },
+        {
+          "link": 7,
+          "nvml_version": 6,
+          "port": 4,
+          "smi_gbps": 26.562,
+          "switch": "00000000:48:00.0"
+        },
+        {
+          "link": 8,
+          "nvml_version": 6,
+          "port": 46,
+          "smi_gbps": 26.562,
+          "switch": "00000000:47:00.0"
+        },
+        {
+          "link": 9,
+          "nvml_version": 6,
+          "port": 47,
+          "smi_gbps": 26.562,
+          "switch": "00000000:47:00.0"
+        },
+        {
+          "link": 10,
+          "nvml_version": 6,
+          "port": 34,
+          "smi_gbps": 26.562,
+          "switch": "00000000:49:00.0"
+        },
+        {
+          "link": 11,
+          "nvml_version": 6,
+          "port": 32,
+          "smi_gbps": 26.562,
+          "switch": "00000000:48:00.0"
+        },
+        {
+          "link": 12,
+          "nvml_version": 6,
+          "port": 34,
+          "smi_gbps": 26.562,
+          "switch": "00000000:4A:00.0"
+        },
+        {
+          "link": 13,
+          "nvml_version": 6,
+          "port": 35,
+          "smi_gbps": 26.562,
+          "switch": "00000000:4A:00.0"
+        },
+        {
+          "link": 14,
+          "nvml_version": 6,
+          "port": 43,
+          "smi_gbps": 26.562,
+          "switch": "00000000:47:00.0"
+        },
+        {
+          "link": 15,
+          "nvml_version": 6,
+          "port": 42,
+          "smi_gbps": 26.562,
+          "switch": "00000000:47:00.0"
+        },
+        {
+          "link": 16,
+          "nvml_version": 6,
+          "port": 38,
+          "smi_gbps": 26.562,
+          "switch": "00000000:4A:00.0"
+        },
+        {
+          "link": 17,
+          "nvml_version": 6,
+          "port": 39,
+          "smi_gbps": 26.562,
+          "switch": "00000000:4A:00.0"
+        }
+      ],
+      "memory_bytes": 102625181696
+    },
+    {
+      "bdf": "00000000:84:00.0",
+      "gpu": 4,
+      "links": [
+        {
+          "link": 0,
+          "nvml_version": 6,
+          "port": 57,
+          "smi_gbps": 26.562,
+          "switch": "00000000:48:00.0"
+        },
+        {
+          "link": 1,
+          "nvml_version": 6,
+          "port": 56,
+          "smi_gbps": 26.562,
+          "switch": "00000000:48:00.0"
+        },
+        {
+          "link": 2,
+          "nvml_version": 6,
+          "port": 60,
+          "smi_gbps": 26.562,
+          "switch": "00000000:49:00.0"
+        },
+        {
+          "link": 3,
+          "nvml_version": 6,
+          "port": 61,
+          "smi_gbps": 26.562,
+          "switch": "00000000:49:00.0"
+        },
+        {
+          "link": 4,
+          "nvml_version": 6,
+          "port": 48,
+          "smi_gbps": 26.562,
+          "switch": "00000000:4A:00.0"
+        },
+        {
+          "link": 5,
+          "nvml_version": 6,
+          "port": 49,
+          "smi_gbps": 26.562,
+          "switch": "00000000:4A:00.0"
+        },
+        {
+          "link": 6,
+          "nvml_version": 6,
+          "port": 59,
+          "smi_gbps": 26.562,
+          "switch": "00000000:47:00.0"
+        },
+        {
+          "link": 7,
+          "nvml_version": 6,
+          "port": 58,
+          "smi_gbps": 26.562,
+          "switch": "00000000:47:00.0"
+        },
+        {
+          "link": 8,
+          "nvml_version": 6,
+          "port": 53,
+          "smi_gbps": 26.562,
+          "switch": "00000000:4A:00.0"
+        },
+        {
+          "link": 9,
+          "nvml_version": 6,
+          "port": 52,
+          "smi_gbps": 26.562,
+          "switch": "00000000:4A:00.0"
+        },
+        {
+          "link": 10,
+          "nvml_version": 6,
+          "port": 44,
+          "smi_gbps": 26.562,
+          "switch": "00000000:49:00.0"
+        },
+        {
+          "link": 11,
+          "nvml_version": 6,
+          "port": 52,
+          "smi_gbps": 26.562,
+          "switch": "00000000:48:00.0"
+        },
+        {
+          "link": 12,
+          "nvml_version": 6,
+          "port": 62,
+          "smi_gbps": 26.562,
+          "switch": "00000000:47:00.0"
+        },
+        {
+          "link": 13,
+          "nvml_version": 6,
+          "port": 63,
+          "smi_gbps": 26.562,
+          "switch": "00000000:47:00.0"
+        },
+        {
+          "link": 14,
+          "nvml_version": 6,
+          "port": 37,
+          "smi_gbps": 26.562,
+          "switch": "00000000:49:00.0"
+        },
+        {
+          "link": 15,
+          "nvml_version": 6,
+          "port": 36,
+          "smi_gbps": 26.562,
+          "switch": "00000000:49:00.0"
+        },
+        {
+          "link": 16,
+          "nvml_version": 6,
+          "port": 49,
+          "smi_gbps": 26.562,
+          "switch": "00000000:48:00.0"
+        },
+        {
+          "link": 17,
+          "nvml_version": 6,
+          "port": 48,
+          "smi_gbps": 26.562,
+          "switch": "00000000:48:00.0"
+        }
+      ],
+      "memory_bytes": 102625181696
+    },
+    {
+      "bdf": "00000000:9C:00.0",
+      "gpu": 5,
+      "links": [
+        {
+          "link": 0,
+          "nvml_version": 6,
+          "port": 60,
+          "smi_gbps": 26.562,
+          "switch": "00000000:48:00.0"
+        },
+        {
+          "link": 1,
+          "nvml_version": 6,
+          "port": 61,
+          "smi_gbps": 26.562,
+          "switch": "00000000:48:00.0"
+        },
+        {
+          "link": 2,
+          "nvml_version": 6,
+          "port": 50,
+          "smi_gbps": 26.562,
+          "switch": "00000000:4A:00.0"
+        },
+        {
+          "link": 3,
+          "nvml_version": 6,
+          "port": 51,
+          "smi_gbps": 26.562,
+          "switch": "00000000:4A:00.0"
+        },
+        {
+          "link": 4,
+          "nvml_version": 6,
+          "port": 45,
+          "smi_gbps": 26.562,
+          "switch": "00000000:48:00.0"
+        },
+        {
+          "link": 5,
+          "nvml_version": 6,
+          "port": 44,
+          "smi_gbps": 26.562,
+          "switch": "00000000:48:00.0"
+        },
+        {
+          "link": 6,
+          "nvml_version": 6,
+          "port": 59,
+          "smi_gbps": 26.562,
+          "switch": "00000000:49:00.0"
+        },
+        {
+          "link": 7,
+          "nvml_version": 6,
+          "port": 58,
+          "smi_gbps": 26.562,
+          "switch": "00000000:49:00.0"
+        },
+        {
+          "link": 8,
+          "nvml_version": 6,
+          "port": 54,
+          "smi_gbps": 26.562,
+          "switch": "00000000:4A:00.0"
+        },
+        {
+          "link": 9,
+          "nvml_version": 6,
+          "port": 55,
+          "smi_gbps": 26.562,
+          "switch": "00000000:4A:00.0"
+        },
+        {
+          "link": 10,
+          "nvml_version": 6,
+          "port": 41,
+          "smi_gbps": 26.562,
+          "switch": "00000000:48:00.0"
+        },
+        {
+          "link": 11,
+          "nvml_version": 6,
+          "port": 18,
+          "smi_gbps": 26.562,
+          "switch": "00000000:49:00.0"
+        },
+        {
+          "link": 12,
+          "nvml_version": 6,
+          "port": 56,
+          "smi_gbps": 26.562,
+          "switch": "00000000:47:00.0"
+        },
+        {
+          "link": 13,
+          "nvml_version": 6,
+          "port": 57,
+          "smi_gbps": 26.562,
+          "switch": "00000000:47:00.0"
+        },
+        {
+          "link": 14,
+          "nvml_version": 6,
+          "port": 54,
+          "smi_gbps": 26.562,
+          "switch": "00000000:49:00.0"
+        },
+        {
+          "link": 15,
+          "nvml_version": 6,
+          "port": 55,
+          "smi_gbps": 26.562,
+          "switch": "00000000:49:00.0"
+        },
+        {
+          "link": 16,
+          "nvml_version": 6,
+          "port": 61,
+          "smi_gbps": 26.562,
+          "switch": "00000000:47:00.0"
+        },
+        {
+          "link": 17,
+          "nvml_version": 6,
+          "port": 60,
+          "smi_gbps": 26.562,
+          "switch": "00000000:47:00.0"
+        }
+      ],
+      "memory_bytes": 102625181696
+    },
+    {
+      "bdf": "00000000:B6:00.0",
+      "gpu": 6,
+      "links": [
+        {
+          "link": 0,
+          "nvml_version": 6,
+          "port": 54,
+          "smi_gbps": 26.562,
+          "switch": "00000000:48:00.0"
+        },
+        {
+          "link": 1,
+          "nvml_version": 6,
+          "port": 55,
+          "smi_gbps": 26.562,
+          "switch": "00000000:48:00.0"
+        },
+        {
+          "link": 2,
+          "nvml_version": 6,
+          "port": 45,
+          "smi_gbps": 26.562,
+          "switch": "00000000:4A:00.0"
+        },
+        {
+          "link": 3,
+          "nvml_version": 6,
+          "port": 44,
+          "smi_gbps": 26.562,
+          "switch": "00000000:4A:00.0"
+        },
+        {
+          "link": 4,
+          "nvml_version": 6,
+          "port": 58,
+          "smi_gbps": 26.562,
+          "switch": "00000000:48:00.0"
+        },
+        {
+          "link": 5,
+          "nvml_version": 6,
+          "port": 59,
+          "smi_gbps": 26.562,
+          "switch": "00000000:48:00.0"
+        },
+        {
+          "link": 6,
+          "nvml_version": 6,
+          "port": 41,
+          "smi_gbps": 26.562,
+          "switch": "00000000:4A:00.0"
+        },
+        {
+          "link": 7,
+          "nvml_version": 6,
+          "port": 40,
+          "smi_gbps": 26.562,
+          "switch": "00000000:4A:00.0"
+        },
+        {
+          "link": 8,
+          "nvml_version": 6,
+          "port": 56,
+          "smi_gbps": 26.562,
+          "switch": "00000000:49:00.0"
+        },
+        {
+          "link": 9,
+          "nvml_version": 6,
+          "port": 57,
+          "smi_gbps": 26.562,
+          "switch": "00000000:49:00.0"
+        },
+        {
+          "link": 10,
+          "nvml_version": 6,
+          "port": 43,
+          "smi_gbps": 26.562,
+          "switch": "00000000:48:00.0"
+        },
+        {
+          "link": 11,
+          "nvml_version": 6,
+          "port": 53,
+          "smi_gbps": 26.562,
+          "switch": "00000000:49:00.0"
+        },
+        {
+          "link": 12,
+          "nvml_version": 6,
+          "port": 55,
+          "smi_gbps": 26.562,
+          "switch": "00000000:47:00.0"
+        },
+        {
+          "link": 13,
+          "nvml_version": 6,
+          "port": 54,
+          "smi_gbps": 26.562,
+          "switch": "00000000:47:00.0"
+        },
+        {
+          "link": 14,
+          "nvml_version": 6,
+          "port": 49,
+          "smi_gbps": 26.562,
+          "switch": "00000000:49:00.0"
+        },
+        {
+          "link": 15,
+          "nvml_version": 6,
+          "port": 48,
+          "smi_gbps": 26.562,
+          "switch": "00000000:49:00.0"
+        },
+        {
+          "link": 16,
+          "nvml_version": 6,
+          "port": 51,
+          "smi_gbps": 26.562,
+          "switch": "00000000:47:00.0"
+        },
+        {
+          "link": 17,
+          "nvml_version": 6,
+          "port": 50,
+          "smi_gbps": 26.562,
+          "switch": "00000000:47:00.0"
+        }
+      ],
+      "memory_bytes": 102625181696
+    },
+    {
+      "bdf": "00000000:BB:00.0",
+      "gpu": 7,
+      "links": [
+        {
+          "link": 0,
+          "nvml_version": 6,
+          "port": 33,
+          "smi_gbps": 26.562,
+          "switch": "00000000:49:00.0"
+        },
+        {
+          "link": 1,
+          "nvml_version": 6,
+          "port": 32,
+          "smi_gbps": 26.562,
+          "switch": "00000000:49:00.0"
+        },
+        {
+          "link": 2,
+          "nvml_version": 6,
+          "port": 37,
+          "smi_gbps": 26.562,
+          "switch": "00000000:4A:00.0"
+        },
+        {
+          "link": 3,
+          "nvml_version": 6,
+          "port": 36,
+          "smi_gbps": 26.562,
+          "switch": "00000000:4A:00.0"
+        },
+        {
+          "link": 4,
+          "nvml_version": 6,
+          "port": 0,
+          "smi_gbps": 26.562,
+          "switch": "00000000:49:00.0"
+        },
+        {
+          "link": 5,
+          "nvml_version": 6,
+          "port": 1,
+          "smi_gbps": 26.562,
+          "switch": "00000000:49:00.0"
+        },
+        {
+          "link": 6,
+          "nvml_version": 6,
+          "port": 34,
+          "smi_gbps": 26.562,
+          "switch": "00000000:47:00.0"
+        },
+        {
+          "link": 7,
+          "nvml_version": 6,
+          "port": 35,
+          "smi_gbps": 26.562,
+          "switch": "00000000:47:00.0"
+        },
+        {
+          "link": 8,
+          "nvml_version": 6,
+          "port": 6,
+          "smi_gbps": 26.562,
+          "switch": "00000000:48:00.0"
+        },
+        {
+          "link": 9,
+          "nvml_version": 6,
+          "port": 7,
+          "smi_gbps": 26.562,
+          "switch": "00000000:48:00.0"
+        },
+        {
+          "link": 10,
+          "nvml_version": 6,
+          "port": 19,
+          "smi_gbps": 26.562,
+          "switch": "00000000:49:00.0"
+        },
+        {
+          "link": 11,
+          "nvml_version": 6,
+          "port": 42,
+          "smi_gbps": 26.562,
+          "switch": "00000000:48:00.0"
+        },
+        {
+          "link": 12,
+          "nvml_version": 6,
+          "port": 33,
+          "smi_gbps": 26.562,
+          "switch": "00000000:4A:00.0"
+        },
+        {
+          "link": 13,
+          "nvml_version": 6,
+          "port": 32,
+          "smi_gbps": 26.562,
+          "switch": "00000000:4A:00.0"
+        },
+        {
+          "link": 14,
+          "nvml_version": 6,
+          "port": 39,
+          "smi_gbps": 26.562,
+          "switch": "00000000:47:00.0"
+        },
+        {
+          "link": 15,
+          "nvml_version": 6,
+          "port": 38,
+          "smi_gbps": 26.562,
+          "switch": "00000000:47:00.0"
+        },
+        {
+          "link": 16,
+          "nvml_version": 6,
+          "port": 35,
+          "smi_gbps": 26.562,
+          "switch": "00000000:48:00.0"
+        },
+        {
+          "link": 17,
+          "nvml_version": 6,
+          "port": 34,
+          "smi_gbps": 26.562,
+          "switch": "00000000:48:00.0"
+        }
+      ],
+      "memory_bytes": 102625181696
+    }
+  ],
+  "driver": "580.82.07",
+  "driver_api": 13000,
+  "gpu": "NVIDIA H20"
+}
