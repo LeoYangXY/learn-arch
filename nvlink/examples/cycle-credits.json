@@ -1,0 +1,9 @@
+{
+  "kind": "cycle",
+  "check": true,
+  "config": {"ingress_flits": 4, "receiver_flits": 2},
+  "trace": {"gpu": 1, "link": 4, "start": 1150, "cycles": 1200, "limit": 50000},
+  "flows": [
+    {"id": "credit_limited", "op": "read", "src": 1, "dst": 0, "link": 4, "bytes": 2048}
+  ]
+}

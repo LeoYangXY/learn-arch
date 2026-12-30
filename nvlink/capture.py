@@ -28,6 +28,7 @@ OUTPUTS = {
     "collision": ("sectors.jsonl.gz", "collision.jsonl.gz"),
     "address": ("colors.jsonl.gz", "address_routes.jsonl.gz"),
     "replay": ("replay_anchors.jsonl.gz", "replay.jsonl.gz"),
+    "window": ("window-forecast.json", "window-labels.json", "window.jsonl.gz"),
 }
 OUTPUTS["quick"] = ("quick.jsonl.gz", *OUTPUTS["aux"], *OUTPUTS["routes"], *OUTPUTS["micro"])
 
@@ -304,6 +305,10 @@ def extension(watch, args):
 def collect(args, root):
     """Write only into the private stage directory; root holds published inputs."""
     forecast = None
+    if args.stage == "window":
+        from .cycle import window
+
+        forecast, planned = window.freeze(args)
     if args.stage in ("test", "stress"):
         from .model import CLOCK_REVISION, digest, forecasts, load
 
@@ -322,6 +327,11 @@ def collect(args, root):
     watch.poll("start", force=True)
     start = datetime.now(timezone.utc).isoformat()
     topology = board.topology()
+    if args.stage == "window":
+        from .model import load
+
+        if topology["devices"] != load(args.profile)["fabric"]["layout"]["devices"]:
+            raise RuntimeError("window profile and local GPU wiring do not match")
     path = root / "topology.json"
     if path.exists() and json.loads(path.read_text()) != topology:
         raise RuntimeError("topology changed; collect to a fresh directory")
@@ -332,7 +342,9 @@ def collect(args, root):
     devices = None
     if args.stage in ("aux", "quick"):
         auxiliary(watch, args)
-    if args.stage in ("async_copy", "hotspot"):
+    if args.stage == "window":
+        window.acquire(watch, args, planned)
+    elif args.stage in ("async_copy", "hotspot"):
         extension(watch, args)
     elif args.stage in ("stripe", "switches"):
         from .striping import acquire, scan_pairs
@@ -393,14 +405,23 @@ def main():
     parser.add_argument("--trials", type=int, default=9)
     parser.add_argument("--seed", type=int, default=4820)
     parser.add_argument(
-        "--profile", type=Path, help="frozen profile for test/stress/replay (default OUT/profile.json)"
+        "--window-fit",
+        type=Path,
+        help="window only: freeze a second experiment using a previous window run",
+    )
+    parser.add_argument(
+        "--profile",
+        type=Path,
+        help="frozen profile for test/stress/replay/window (default OUT/profile.json)",
     )
     args = parser.parse_args()
+    if args.window_fit and args.stage != "window":
+        parser.error("--window-fit is only for the window stage")
     if not 3 <= args.trials <= 31:
         parser.error("use 3..31 trials")
     root = args.out
     args.profile = args.profile or root / "profile.json"
-    if args.stage in ("test", "stress", "replay") and not args.profile.is_file():
+    if args.stage in ("test", "stress", "replay", "window") and not args.profile.is_file():
         parser.error("fit a profile before capturing held-out measurements")
     try:
         with staged_run(root, args.stage) as work:

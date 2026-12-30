@@ -1,0 +1,7 @@
+{
+  "kind": "cycle",
+  "check": true,
+  "flows": [
+    {"id": "demand", "op": "read", "src": 1, "dst": 0, "link": 4, "bytes": 128}
+  ]
+}

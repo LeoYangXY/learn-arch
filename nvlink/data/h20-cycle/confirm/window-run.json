@@ -1,0 +1,1949 @@
+{
+  "devices": null,
+  "error_delta": {
+    "0": {
+      "crc": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "recovery": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "replay": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "1": {
+      "crc": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "recovery": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "replay": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "2": {
+      "crc": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "recovery": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "replay": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "3": {
+      "crc": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "recovery": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "replay": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "4": {
+      "crc": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "recovery": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "replay": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "5": {
+      "crc": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "recovery": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "replay": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "6": {
+      "crc": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "recovery": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "replay": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "7": {
+      "crc": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "recovery": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "replay": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "forecast": {
+    "cases": 160,
+    "cohort_fit": {
+      "128": {
+        "fast_ns": 838.8888888888889,
+        "return_extra": 74,
+        "samples": 2304,
+        "service": 1168,
+        "slow_ns": 889.3333333333334
+      },
+      "256": {
+        "fast_ns": 856.6666666666666,
+        "return_extra": 74,
+        "samples": 2304,
+        "service": 1185,
+        "slow_ns": 906.8888888888889
+      }
+    },
+    "frozen_utc": "2026-12-30T06:54:19.249269+00:00",
+    "predictions_sha256": "4b4a220d7dccf3833ec17cdd7d2b8162aaa2aa4e3ec35aaaf6460b6f0293b6d7",
+    "profile_sha256": "0fdfa3d3b284029f55428047ae26b7bb3f1316f355fe79fd0c502534a81782aa",
+    "training_sha256": "581030a098682b6b5794113a59f0dba7ef0b1f7bf146a9d044b43fee74dba56f"
+  },
+  "idle_kib": {
+    "0": {
+      "rx": [
+        0
+      ],
+      "tx": [
+        0
+      ],
+      "wire_rx": [
+        8
+      ],
+      "wire_tx": [
+        7
+      ]
+    },
+    "1": {
+      "rx": [
+        0
+      ],
+      "tx": [
+        0
+      ],
+      "wire_rx": [
+        4
+      ],
+      "wire_tx": [
+        3
+      ]
+    },
+    "2": {
+      "rx": [
+        0
+      ],
+      "tx": [
+        0
+      ],
+      "wire_rx": [
+        8
+      ],
+      "wire_tx": [
+        8
+      ]
+    },
+    "3": {
+      "rx": [
+        0
+      ],
+      "tx": [
+        0
+      ],
+      "wire_rx": [
+        7
+      ],
+      "wire_tx": [
+        4
+      ]
+    },
+    "4": {
+      "rx": [
+        0
+      ],
+      "tx": [
+        0
+      ],
+      "wire_rx": [
+        8
+      ],
+      "wire_tx": [
+        7
+      ]
+    },
+    "5": {
+      "rx": [
+        0
+      ],
+      "tx": [
+        0
+      ],
+      "wire_rx": [
+        5
+      ],
+      "wire_tx": [
+        5
+      ]
+    },
+    "6": {
+      "rx": [
+        0
+      ],
+      "tx": [
+        0
+      ],
+      "wire_rx": [
+        6
+      ],
+      "wire_tx": [
+        6
+      ]
+    },
+    "7": {
+      "rx": [
+        0
+      ],
+      "tx": [
+        0
+      ],
+      "wire_rx": [
+        7
+      ],
+      "wire_tx": [
+        9
+      ]
+    }
+  },
+  "nvml_py": "13.615.71",
+  "samples": [
+    {
+      "cards": [
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 73901,
+          "sm_mhz": 345,
+          "temp_c": 34
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 72243,
+          "sm_mhz": 345,
+          "temp_c": 33
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 75247,
+          "sm_mhz": 345,
+          "temp_c": 31
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 72117,
+          "sm_mhz": 345,
+          "temp_c": 30
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 71960,
+          "sm_mhz": 345,
+          "temp_c": 33
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 73813,
+          "sm_mhz": 345,
+          "temp_c": 35
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 72883,
+          "sm_mhz": 345,
+          "temp_c": 30
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 72958,
+          "sm_mhz": 345,
+          "temp_c": 30
+        }
+      ],
+      "case": "start",
+      "wall_s": 0.0
+    },
+    {
+      "cards": [
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 73859,
+          "sm_mhz": 345,
+          "temp_c": 34
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 72324,
+          "sm_mhz": 345,
+          "temp_c": 33
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 75300,
+          "sm_mhz": 345,
+          "temp_c": 31
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 72131,
+          "sm_mhz": 345,
+          "temp_c": 30
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 71962,
+          "sm_mhz": 345,
+          "temp_c": 33
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 73817,
+          "sm_mhz": 345,
+          "temp_c": 35
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 72890,
+          "sm_mhz": 345,
+          "temp_c": 30
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 72924,
+          "sm_mhz": 345,
+          "temp_c": 30
+        }
+      ],
+      "case": "label:0",
+      "wall_s": 0.872
+    },
+    {
+      "cards": [
+        {
+          "busy_pct": 2,
+          "mem_mhz": 2619,
+          "power_mw": 83401,
+          "sm_mhz": 1980,
+          "temp_c": 35
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 75513,
+          "sm_mhz": 1980,
+          "temp_c": 34
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 77765,
+          "sm_mhz": 345,
+          "temp_c": 31
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 72156,
+          "sm_mhz": 345,
+          "temp_c": 30
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 71938,
+          "sm_mhz": 345,
+          "temp_c": 33
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 73835,
+          "sm_mhz": 345,
+          "temp_c": 35
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 74686,
+          "sm_mhz": 765,
+          "temp_c": 30
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 72959,
+          "sm_mhz": 345,
+          "temp_c": 30
+        }
+      ],
+      "case": "window:4",
+      "wall_s": 3.792
+    },
+    {
+      "cards": [
+        {
+          "busy_pct": 2,
+          "mem_mhz": 2619,
+          "power_mw": 118307,
+          "sm_mhz": 1980,
+          "temp_c": 36
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 108997,
+          "sm_mhz": 1980,
+          "temp_c": 35
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 76142,
+          "sm_mhz": 345,
+          "temp_c": 31
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 72134,
+          "sm_mhz": 345,
+          "temp_c": 30
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 71918,
+          "sm_mhz": 345,
+          "temp_c": 33
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 73849,
+          "sm_mhz": 345,
+          "temp_c": 35
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 74999,
+          "sm_mhz": 765,
+          "temp_c": 30
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 72934,
+          "sm_mhz": 345,
+          "temp_c": 30
+        }
+      ],
+      "case": "label:0",
+      "wall_s": 4.272
+    },
+    {
+      "cards": [
+        {
+          "busy_pct": 2,
+          "mem_mhz": 2619,
+          "power_mw": 142821,
+          "sm_mhz": 1980,
+          "temp_c": 36
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 127012,
+          "sm_mhz": 1980,
+          "temp_c": 35
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 75229,
+          "sm_mhz": 345,
+          "temp_c": 31
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 72125,
+          "sm_mhz": 345,
+          "temp_c": 30
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 113528,
+          "sm_mhz": 1980,
+          "temp_c": 35
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 73864,
+          "sm_mhz": 345,
+          "temp_c": 35
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 74278,
+          "sm_mhz": 345,
+          "temp_c": 30
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 72908,
+          "sm_mhz": 345,
+          "temp_c": 30
+        }
+      ],
+      "case": "label:1",
+      "wall_s": 4.998
+    },
+    {
+      "cards": [
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 129192,
+          "sm_mhz": 1980,
+          "temp_c": 35
+        },
+        {
+          "busy_pct": 2,
+          "mem_mhz": 2619,
+          "power_mw": 128616,
+          "sm_mhz": 1980,
+          "temp_c": 36
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 114706,
+          "sm_mhz": 1980,
+          "temp_c": 33
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 72069,
+          "sm_mhz": 345,
+          "temp_c": 30
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 125207,
+          "sm_mhz": 1980,
+          "temp_c": 34
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 73881,
+          "sm_mhz": 345,
+          "temp_c": 35
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 73048,
+          "sm_mhz": 345,
+          "temp_c": 30
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 72930,
+          "sm_mhz": 345,
+          "temp_c": 30
+        }
+      ],
+      "case": "label:1",
+      "wall_s": 5.681
+    },
+    {
+      "cards": [
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 118347,
+          "sm_mhz": 1980,
+          "temp_c": 35
+        },
+        {
+          "busy_pct": 2,
+          "mem_mhz": 2619,
+          "power_mw": 140529,
+          "sm_mhz": 1980,
+          "temp_c": 36
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 132507,
+          "sm_mhz": 1980,
+          "temp_c": 32
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 72121,
+          "sm_mhz": 345,
+          "temp_c": 30
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 114163,
+          "sm_mhz": 1980,
+          "temp_c": 34
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 108459,
+          "sm_mhz": 1980,
+          "temp_c": 37
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 72851,
+          "sm_mhz": 345,
+          "temp_c": 30
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 72935,
+          "sm_mhz": 345,
+          "temp_c": 30
+        }
+      ],
+      "case": "label:2",
+      "wall_s": 6.307
+    },
+    {
+      "cards": [
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 118343,
+          "sm_mhz": 1980,
+          "temp_c": 35
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 127585,
+          "sm_mhz": 1980,
+          "temp_c": 35
+        },
+        {
+          "busy_pct": 3,
+          "mem_mhz": 2619,
+          "power_mw": 132905,
+          "sm_mhz": 1980,
+          "temp_c": 33
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 106939,
+          "sm_mhz": 1980,
+          "temp_c": 32
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 114170,
+          "sm_mhz": 1980,
+          "temp_c": 34
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 129908,
+          "sm_mhz": 1980,
+          "temp_c": 36
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 72831,
+          "sm_mhz": 345,
+          "temp_c": 30
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 72907,
+          "sm_mhz": 345,
+          "temp_c": 30
+        }
+      ],
+      "case": "label:2",
+      "wall_s": 6.962
+    },
+    {
+      "cards": [
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 118347,
+          "sm_mhz": 1980,
+          "temp_c": 36
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 115255,
+          "sm_mhz": 1980,
+          "temp_c": 35
+        },
+        {
+          "busy_pct": 2,
+          "mem_mhz": 2619,
+          "power_mw": 135513,
+          "sm_mhz": 1980,
+          "temp_c": 33
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 115091,
+          "sm_mhz": 1980,
+          "temp_c": 31
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 114232,
+          "sm_mhz": 1980,
+          "temp_c": 34
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 118086,
+          "sm_mhz": 1980,
+          "temp_c": 36
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 135300,
+          "sm_mhz": 1980,
+          "temp_c": 32
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 72868,
+          "sm_mhz": 345,
+          "temp_c": 30
+        }
+      ],
+      "case": "window:62",
+      "wall_s": 9.075
+    },
+    {
+      "cards": [
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 118430,
+          "sm_mhz": 1980,
+          "temp_c": 36
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 115307,
+          "sm_mhz": 1980,
+          "temp_c": 35
+        },
+        {
+          "busy_pct": 11,
+          "mem_mhz": 2619,
+          "power_mw": 130866,
+          "sm_mhz": 1980,
+          "temp_c": 33
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 115003,
+          "sm_mhz": 1980,
+          "temp_c": 31
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 114223,
+          "sm_mhz": 1980,
+          "temp_c": 34
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 118137,
+          "sm_mhz": 1980,
+          "temp_c": 36
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 129917,
+          "sm_mhz": 1980,
+          "temp_c": 33
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 72881,
+          "sm_mhz": 345,
+          "temp_c": 30
+        }
+      ],
+      "case": "label:3",
+      "wall_s": 10.942
+    },
+    {
+      "cards": [
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 118455,
+          "sm_mhz": 1980,
+          "temp_c": 36
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 115289,
+          "sm_mhz": 1980,
+          "temp_c": 35
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 127522,
+          "sm_mhz": 1980,
+          "temp_c": 32
+        },
+        {
+          "busy_pct": 2,
+          "mem_mhz": 2619,
+          "power_mw": 129053,
+          "sm_mhz": 1980,
+          "temp_c": 32
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 126899,
+          "sm_mhz": 1980,
+          "temp_c": 35
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 118173,
+          "sm_mhz": 1980,
+          "temp_c": 36
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 126869,
+          "sm_mhz": 1980,
+          "temp_c": 32
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 72898,
+          "sm_mhz": 345,
+          "temp_c": 30
+        }
+      ],
+      "case": "label:3",
+      "wall_s": 11.486
+    },
+    {
+      "cards": [
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 118502,
+          "sm_mhz": 1980,
+          "temp_c": 36
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 115300,
+          "sm_mhz": 1980,
+          "temp_c": 35
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 118434,
+          "sm_mhz": 1980,
+          "temp_c": 32
+        },
+        {
+          "busy_pct": 2,
+          "mem_mhz": 2619,
+          "power_mw": 139213,
+          "sm_mhz": 1980,
+          "temp_c": 32
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 124769,
+          "sm_mhz": 1980,
+          "temp_c": 34
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 118202,
+          "sm_mhz": 1980,
+          "temp_c": 36
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 117650,
+          "sm_mhz": 1980,
+          "temp_c": 32
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 115677,
+          "sm_mhz": 1980,
+          "temp_c": 32
+        }
+      ],
+      "case": "label:4",
+      "wall_s": 12.197
+    },
+    {
+      "cards": [
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 118525,
+          "sm_mhz": 1980,
+          "temp_c": 36
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 115300,
+          "sm_mhz": 1980,
+          "temp_c": 35
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 118466,
+          "sm_mhz": 1980,
+          "temp_c": 32
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 131300,
+          "sm_mhz": 1980,
+          "temp_c": 32
+        },
+        {
+          "busy_pct": 4,
+          "mem_mhz": 2619,
+          "power_mw": 125561,
+          "sm_mhz": 1980,
+          "temp_c": 35
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 129366,
+          "sm_mhz": 1980,
+          "temp_c": 37
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 117622,
+          "sm_mhz": 1980,
+          "temp_c": 32
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 130274,
+          "sm_mhz": 1980,
+          "temp_c": 31
+        }
+      ],
+      "case": "label:4",
+      "wall_s": 12.67
+    },
+    {
+      "cards": [
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 131090,
+          "sm_mhz": 1980,
+          "temp_c": 37
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 115374,
+          "sm_mhz": 1980,
+          "temp_c": 35
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 118390,
+          "sm_mhz": 1980,
+          "temp_c": 32
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 116479,
+          "sm_mhz": 1980,
+          "temp_c": 31
+        },
+        {
+          "busy_pct": 4,
+          "mem_mhz": 2619,
+          "power_mw": 139857,
+          "sm_mhz": 1980,
+          "temp_c": 36
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 131240,
+          "sm_mhz": 1980,
+          "temp_c": 36
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 117641,
+          "sm_mhz": 1980,
+          "temp_c": 32
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 118374,
+          "sm_mhz": 1980,
+          "temp_c": 31
+        }
+      ],
+      "case": "label:5",
+      "wall_s": 13.177
+    },
+    {
+      "cards": [
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 132530,
+          "sm_mhz": 1980,
+          "temp_c": 36
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 115352,
+          "sm_mhz": 1980,
+          "temp_c": 35
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 118558,
+          "sm_mhz": 1980,
+          "temp_c": 32
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 115069,
+          "sm_mhz": 1980,
+          "temp_c": 32
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 130450,
+          "sm_mhz": 1980,
+          "temp_c": 35
+        },
+        {
+          "busy_pct": 2,
+          "mem_mhz": 2619,
+          "power_mw": 132115,
+          "sm_mhz": 1980,
+          "temp_c": 37
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 128760,
+          "sm_mhz": 1980,
+          "temp_c": 33
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 114170,
+          "sm_mhz": 1980,
+          "temp_c": 31
+        }
+      ],
+      "case": "label:5",
+      "wall_s": 13.694
+    },
+    {
+      "cards": [
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 118523,
+          "sm_mhz": 1980,
+          "temp_c": 36
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 128308,
+          "sm_mhz": 1980,
+          "temp_c": 36
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 118485,
+          "sm_mhz": 1980,
+          "temp_c": 32
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 115146,
+          "sm_mhz": 1980,
+          "temp_c": 32
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 114362,
+          "sm_mhz": 1980,
+          "temp_c": 35
+        },
+        {
+          "busy_pct": 3,
+          "mem_mhz": 2619,
+          "power_mw": 131260,
+          "sm_mhz": 1980,
+          "temp_c": 37
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 117735,
+          "sm_mhz": 1980,
+          "temp_c": 32
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 114156,
+          "sm_mhz": 1980,
+          "temp_c": 31
+        }
+      ],
+      "case": "window:134",
+      "wall_s": 15.739
+    },
+    {
+      "cards": [
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 118532,
+          "sm_mhz": 1980,
+          "temp_c": 36
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 132323,
+          "sm_mhz": 1980,
+          "temp_c": 36
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 118589,
+          "sm_mhz": 1980,
+          "temp_c": 33
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 115215,
+          "sm_mhz": 1980,
+          "temp_c": 32
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 114343,
+          "sm_mhz": 1980,
+          "temp_c": 35
+        },
+        {
+          "busy_pct": 2,
+          "mem_mhz": 2619,
+          "power_mw": 135010,
+          "sm_mhz": 1980,
+          "temp_c": 37
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 117742,
+          "sm_mhz": 1980,
+          "temp_c": 32
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 114177,
+          "sm_mhz": 1980,
+          "temp_c": 32
+        }
+      ],
+      "case": "label:6",
+      "wall_s": 16.756
+    },
+    {
+      "cards": [
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 118572,
+          "sm_mhz": 1980,
+          "temp_c": 36
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 124117,
+          "sm_mhz": 1980,
+          "temp_c": 35
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 118480,
+          "sm_mhz": 1980,
+          "temp_c": 33
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 115136,
+          "sm_mhz": 1980,
+          "temp_c": 32
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 114382,
+          "sm_mhz": 1980,
+          "temp_c": 35
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 126938,
+          "sm_mhz": 1980,
+          "temp_c": 37
+        },
+        {
+          "busy_pct": 2,
+          "mem_mhz": 2619,
+          "power_mw": 129720,
+          "sm_mhz": 1980,
+          "temp_c": 33
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 125523,
+          "sm_mhz": 1980,
+          "temp_c": 32
+        }
+      ],
+      "case": "label:6",
+      "wall_s": 17.228
+    },
+    {
+      "cards": [
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 118604,
+          "sm_mhz": 1980,
+          "temp_c": 36
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 118116,
+          "sm_mhz": 1980,
+          "temp_c": 35
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 129495,
+          "sm_mhz": 1980,
+          "temp_c": 34
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 115187,
+          "sm_mhz": 1980,
+          "temp_c": 32
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 114390,
+          "sm_mhz": 1980,
+          "temp_c": 35
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 120034,
+          "sm_mhz": 1980,
+          "temp_c": 37
+        },
+        {
+          "busy_pct": 4,
+          "mem_mhz": 2619,
+          "power_mw": 143925,
+          "sm_mhz": 1980,
+          "temp_c": 33
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 127553,
+          "sm_mhz": 1980,
+          "temp_c": 32
+        }
+      ],
+      "case": "label:7",
+      "wall_s": 17.706
+    },
+    {
+      "cards": [
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 132256,
+          "sm_mhz": 1980,
+          "temp_c": 37
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 115516,
+          "sm_mhz": 1980,
+          "temp_c": 35
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 131970,
+          "sm_mhz": 1980,
+          "temp_c": 33
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 115148,
+          "sm_mhz": 1980,
+          "temp_c": 32
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 114375,
+          "sm_mhz": 1980,
+          "temp_c": 35
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 118300,
+          "sm_mhz": 1980,
+          "temp_c": 37
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 130524,
+          "sm_mhz": 1980,
+          "temp_c": 32
+        },
+        {
+          "busy_pct": 1,
+          "mem_mhz": 2619,
+          "power_mw": 128945,
+          "sm_mhz": 1980,
+          "temp_c": 33
+        }
+      ],
+      "case": "label:7",
+      "wall_s": 18.316
+    },
+    {
+      "cards": [
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 128480,
+          "sm_mhz": 1980,
+          "temp_c": 36
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 115579,
+          "sm_mhz": 1980,
+          "temp_c": 35
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 118570,
+          "sm_mhz": 1980,
+          "temp_c": 33
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 131401,
+          "sm_mhz": 1980,
+          "temp_c": 33
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 114421,
+          "sm_mhz": 1980,
+          "temp_c": 35
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 118360,
+          "sm_mhz": 1980,
+          "temp_c": 37
+        },
+        {
+          "busy_pct": 0,
+          "mem_mhz": 2619,
+          "power_mw": 117834,
+          "sm_mhz": 1980,
+          "temp_c": 32
+        },
+        {
+          "busy_pct": 5,
+          "mem_mhz": 2619,
+          "power_mw": 139435,
+          "sm_mhz": 1980,
+          "temp_c": 32
+        }
+      ],
+      "case": "end",
+      "wall_s": 19.002
+    }
+  ],
+  "seconds": 19.293,
+  "seed": 7913,
+  "stage": "window",
+  "start_utc": "2026-12-30T06:54:19.388148+00:00",
+  "trials": 9,
+  "verified": true
+}

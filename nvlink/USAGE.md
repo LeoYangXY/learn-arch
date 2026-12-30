@@ -1,6 +1,8 @@
 # H20 NVLink 模拟器：离线使用和复测
 
-从仓库的 `learn-arch/` 目录运行。**拟合、预测、回放和单测只需 Python 3.10+ 标准库**。默认读取随附的 `nvlink/data/h20/profile.json`，模拟时不访问硬件，也不需要加载训练、测试记录。只有最后一节重新采集才会使用 GPU。
+从仓库的 `learn-arch/` 目录运行。**行为模型只需 Python 3.10+ 标准库**。默认读取随附的 `nvlink/data/h20/profile.json`，模拟时不访问硬件，也不需要加载训练、测试记录。只有实际重新采集才会使用 GPU。
+
+要看具体事务、有限队列、交叉开关和信用时序，先 `make -C nvlink cycle` 编译 CPU 引擎，再运行 `python3 -B -m nvlink cycle nvlink/examples/cycle-read.json`。这条路径还需要 C++17；显式选择 `return_model:"warp"` 时会加载本机的 SM 回程参数。见[逐拍模拟和波形导出](cycle/README.md)、[新硬件验收](cycle/VALIDATION.md)。普通 `simulate` 不会自动切换精度层次。
 
 ## 先重放一个真实的地址序列
 
@@ -27,8 +29,7 @@ from nvlink.model import load, simulate
 
 p = load()
 for schedule in ("rotate", "column", "shuffle", "unordered"):
-    r = simulate(p, {"kind":"alltoall", "mode":"ce_push",
-                     "schedule":schedule, "bytes":32 * 1024**2})
+    r = simulate(p, {"kind": "alltoall", "mode": "ce_push", "schedule": schedule, "bytes": 32 * 1024**2})
     print(schedule, round(r["us"], 2), round(r["goodput_gbps"], 2))
 ```
 

@@ -1,0 +1,11 @@
+{
+  "kind": "cycle",
+  "check": true,
+  "config": {"arbiter": "islip", "iterations": 2},
+  "trace": {"gpu": 0, "link": 0, "start": 258, "cycles": 8},
+  "flows": [
+    {"id": "A", "op": "write", "src": 0, "dst": 6, "link": 0, "bytes": 8192, "service_cycles": 30},
+    {"id": "B", "op": "write", "src": 0, "dst": 7, "link": 0, "bytes": 8192, "service_cycles": 30},
+    {"id": "C", "op": "write", "src": 1, "dst": 7, "link": 4, "bytes": 8192, "service_cycles": 30}
+  ]
+}

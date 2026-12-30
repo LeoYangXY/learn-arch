@@ -167,7 +167,11 @@
 
 专题：[给两个互连岛选 NCCL 通信路径，谁发令、谁推进、谁收尾？](topics/current-collectives.md)
 
+**NVLink 微架构研读课**：[从实测和模拟器学 NVLink](nvlink/guide/README.md)。优化现有 H20，先读 01–04：事务量、选口、在途窗口和八卡调度；自己设计通信硬件，再读 05–06：标签回配、信用、反压和交换仲裁。可直接在 GitHub 看逐拍记录，不要求有 GPU。
+
 本机实测：[8×H20 的 NVLink：从地址选口到 56 条并发流](nvlink/README.md) · [模拟器与复测说明](nvlink/USAGE.md) · [独立验收和失败案例](nvlink/VALIDATION.md)
+
+逐拍推演：[一次远端读的 1204 拍：分包、虚通道、仲裁与信用回传](nvlink/cycle/README.md) · [八卡实测：哪些内部假设能被反证，哪些仍不能区分](nvlink/cycle/VALIDATION.md)
 
 ### 训练时谁和谁通信
 

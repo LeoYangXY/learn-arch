@@ -1,0 +1,24 @@
+{
+  "kind": "cycle",
+  "config": {"atomic_gap": 16, "tags": 64},
+  "flows": [
+    {
+      "id": "send", "op": "write", "src": 0, "dst": 1, "bytes": 65536,
+      "txn_bytes": 256, "packet_bytes": 128, "burst": 16, "pause_cycles": 128,
+      "page": {"anchors": [8, 12, 13, 0, 3], "offset_bytes": 0}
+    },
+    {
+      "id": "signal", "after": ["send"], "op": "atomic", "src": 0, "dst": 1,
+      "bytes": 4, "link": 0, "atomic_word": 29
+    },
+    {
+      "id": "competitor", "op": "atomic", "src": 2, "dst": 1,
+      "bytes": 2048, "link": 5, "atomic_word": 29, "release_cycle": 4000
+    },
+    {
+      "id": "consume", "after": ["signal"], "op": "read", "src": 1, "dst": 3,
+      "chains": 2, "steps": 32, "txn_bytes": 128, "link": 4,
+      "return_model": "warp", "sm_ids": [0, 6]
+    }
+  ]
+}

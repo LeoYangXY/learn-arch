@@ -1,0 +1,16 @@
+{
+  "kind": "cycle",
+  "flows": [
+    {
+      "id": "warp_chains",
+      "op": "read",
+      "src": 1,
+      "dst": 0,
+      "txn_bytes": 128,
+      "chains": 312,
+      "steps": 144,
+      "return_model": "warp",
+      "tx_links": [4, 5, 17, 16, 9, 8, 7, 14, 3, 2, 0, 6, 13, 12, 11, 1, 10, 15]
+    }
+  ]
+}

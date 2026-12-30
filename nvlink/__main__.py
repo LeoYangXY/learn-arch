@@ -6,6 +6,7 @@ import sys
 from pathlib import Path
 
 from . import model
+from .cycle import cli as cycle_cli
 from .records import DATA
 
 
@@ -26,6 +27,7 @@ def main():
     val.add_argument("--profile", type=Path, help="default DATA/profile.json")
     val.add_argument("--out", type=Path, help="write report.json and case/flow CSVs here")
     val.add_argument("--stage", choices=(*model.HOLDOUT, "all"), default="all")
+    cycle_cli.register(commands)
     args = parser.parse_args()
     try:
         if args.command == "fit":
@@ -39,7 +41,9 @@ def main():
                 path.write_text(payload)
             print(f"{path}: {model.digest(path)}")
             return
-        if args.command == "simulate":
+        if args.command == "cycle":
+            result = cycle_cli.run(args)
+        elif args.command == "simulate":
             text = sys.stdin.read() if str(args.request) == "-" else args.request.read_text()
             result = model.simulate(
                 model.load(args.profile),

@@ -1,0 +1,19 @@
+{
+  "kind": "cycle",
+  "check": true,
+  "config": {
+    "vcs": 2,
+    "vc_mode": "split",
+    "receiver_flits": 1,
+    "ingress_flits": 1,
+    "output_flits": 1,
+    "inject_packets": 1,
+    "service_slots": 1,
+    "tags": 32,
+    "credit_delay": 8
+  },
+  "flows": [
+    {"id":"a","op":"read","src":0,"dst":1,"link":0,"bytes":1920,"service_cycles":1},
+    {"id":"b","op":"read","src":1,"dst":0,"link":4,"bytes":1920,"service_cycles":1}
+  ]
+}

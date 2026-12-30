@@ -221,12 +221,16 @@ def simulate(p, q, *, trace=False, samples=25, seed=4820):
         raise TypeError("request must be a JSON object")
     kind = q.get("kind", "bulk")
     layout = p["fabric"]["layout"]
+    if kind == "cycle":
+        from .cycle import simulate as simulate_cycles
+
+        return simulate_cycles(p, q, trace=trace, seed=seed)
     if kind == "alltoall":
         return fabric.simulate(p["fabric"], _alltoall(q, seed), trace=trace, samples=samples, seed=seed)
     if kind == "bulk":
         return fabric.simulate(p["fabric"], _bulk(p, q), trace=trace, samples=samples, seed=seed)
     if trace:
-        raise ValueError("event traces are available for bulk and alltoall only")
+        raise ValueError("event traces are available for bulk, alltoall and cycle only")
     if kind == "path":
         _fields(q, "src dst link")
         return _path(layout, q)

@@ -1,0 +1,10 @@
+{
+  "kind": "cycle",
+  "check": true,
+  "config": {"tags": 2},
+  "flows": [
+    {"id": "A", "op": "read", "src": 1, "dst": 0, "link": 4, "bytes": 128, "service_cycles": 100},
+    {"id": "B", "op": "read", "src": 1, "dst": 0, "link": 4, "bytes": 128, "service_cycles": 1},
+    {"id": "C", "op": "read", "src": 1, "dst": 0, "link": 4, "bytes": 128, "service_cycles": 5}
+  ]
+}

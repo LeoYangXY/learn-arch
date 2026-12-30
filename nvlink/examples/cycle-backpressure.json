@@ -1,0 +1,10 @@
+{
+  "kind": "cycle",
+  "flows": [
+    {"id": "a", "op": "write", "src": 0, "dst": 7, "link": 0, "bytes": 131072},
+    {"id": "b", "op": "write", "src": 1, "dst": 7, "link": 4, "bytes": 131072},
+    {"id": "c", "op": "write", "src": 2, "dst": 7, "link": 5, "bytes": 131072},
+    {"id": "d", "op": "write", "src": 3, "dst": 7, "link": 17, "bytes": 131072},
+    {"id": "side", "op": "write", "src": 0, "dst": 6, "link": 0, "bytes": 32768}
+  ]
+}
